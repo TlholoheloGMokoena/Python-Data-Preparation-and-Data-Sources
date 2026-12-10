@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "source_system": "Inventory Management System (synthetic extract)",
+    "currency": "ZAR",
+    "note": "List_Price is the catalogue price in South African Rand.",
+    "record_count": 42
+  },
+  "products": [
+    {
+      "Product_ID": "P001",
+      "Product_Name": "Tastic Long Grain Rice",
+      "Category": "Groceries",
+      "Brand": "Tastic",
+      "List_Price": 44.99,
+      "Supplier_ID": "S01",
+      "Supplier_Name": "Highveld Foods Supply",
+      "Stock_Quantity": 12
+    },
+    {
+      "Product_ID": "P002",
+      "Product_Name": "White Star Maize Meal",
+      "Category": "groceries ",
+      "Brand": "White Star",
+      "List_Price": 54.99,
+      "Supplier_ID": "S02",
+      "Supplier_Name": "Free State Agri Supplies",
+      "Stock_Quantity": 125
+    },
+    {
+      "Product_ID": "P003",
+      "Product_Name": "Sasko Cake Flour",
+      "Category": null,
+      "Brand": "Sasko",
+      "List_Price": 36.99,
+      "Supplier_ID": "S01",
+      "Supplier_Name": "Highveld Foods Supply",
+      "Stock_Quantity": 71
+    },
+    {
+      "Product_ID": "P004",
+      "Product_Name": "Koo Baked Beans",
+      "Category": "Groceries",
+      "Brand": null,
+      "List_Price": 17.99,
+      "Supplier_ID": "S01",
+      "Supplier_Name": "Highveld Foods Supply",
+      "Stock_Quantity": 346
+    },
+    {
+      "Product_ID": "P005",
+      "Product_Name": "  Jungle  Oats ",
+      "Category": "Groceries",
+      "Brand": "Jungle",
+      "List_Price": 49.99,
+      "Supplier_ID": "S01",
+      "Supplier_Name": "Highveld Foods Supply",
+      "Stock_Quantity": 302
+    },
+    {
+      "Product_ID": "P006",
+      "Product_Name": "Albany Best Of Both Bread",
+      "Category": "Groceries",
+      "Brand": "Albany",
+      "List_Price": 18.99,
+      "Supplier_ID": "S02",
+      "Supplier_Name": "Free State Agri Supplies",
+      "Stock_Quantity": 16
+    },
+    {
+      "Product_ID": "P007",
+      "Product_Name": "All Gold Tomato Sauce",
+      "Category": "Groceries",
+      "Brand": "All Gold",
+      "List_Price": 32.99,
+      "Supplier_ID": null,
+      "Supplier_Name": null,
+      "Stock_Quantity": 47
+    },
+    {
+      "Product_ID": "P008",
+      "Product_Name": "Simba Chips",
+      "Category": "Grocery",
+      "Brand": "Simba",
+      "List_Price": 16.99,
+      "Supplier_ID": "S01",
+      "Supplier_Name": "Highveld Foods Supply",
+      "Stock_Quantity": 119
+    },
+    {
+      "Product_ID": "P009",
+      "Product_Name": "Coca-Cola 2L",
+      "Category": null,
+      "Brand": "Coca-Cola",
+      "List_Price": 27.99,
+      "Supplier_ID": "S03",
+      "Supplier_Name": "Natal Beverage Partners",
+      "Stock_Quantity": 287
+    },
+    {
+      "Product_ID": "P010",
+      "Product_Name": "Fanta Orange 2L",
+      "Category": "Beverages",
+      "Brand": "Fanta",
+      "List_Price": 26.99,
+      "Supplier_ID": "S03",
+      "Supplier_Name": "Natal Beverage Partners",
+      "Stock_Quantity": 366
+    },
+    {
+      "Product_ID": "P011",
+      "Product_Name": "appletiser 1.25l",
+      "Category": "Beverages",
+      "Brand": "Appletiser",
+      "List_Price": 28.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 112
+    },
+    {
+      "Product_ID": "P012",
+      "Product_Name": "Ceres Orange Juice",
+      "Category": "Beverages",
+      "Brand": "Ceres",
+      "List_Price": 31.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 301
+    },
+    {
+      "Product_ID": "P013",
+      "Product_Name": "Five Roses Tea Bags",
+      "Category": null,
+      "Brand": "Five Roses",
+      "List_Price": 39.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 414
+    },
+    {
+      "Product_ID": "P014",
+      "Product_Name": "Ricoffy Instant Coffee",
+      "Category": "Beverages",
+      "Brand": "Ricoffy",
+      "List_Price": 0,
+      "Supplier_ID": "S03",
+      "Supplier_Name": "Natal Beverage Partners",
+      "Stock_Quantity": 388
+    },
+    {
+      "Product_ID": "P015",
+      "Product_Name": "Freshpak Rooibos Tea",
+      "Category": "Beverages",
+      "Brand": "Freshpak",
+      "List_Price": 37.99,
+      "Supplier_ID": "S03",
+      "Supplier_Name": "Natal Beverage Partners",
+      "Stock_Quantity": 357
+    },
+    {
+      "Product_ID": "P016",
+      "Product_Name": "VALPRE SPRING WATER 5L",
+      "Category": "Beverages",
+      "Brand": "Valpre",
+      "List_Price": 24.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 174
+    },
+    {
+      "Product_ID": "P017",
+      "Product_Name": "Omo Washing Powder",
+      "Category": "Household",
+      "Brand": "Omo",
+      "List_Price": "R89.99",
+      "Supplier_ID": "S05",
+      "Supplier_Name": "Gauteng Household Traders",
+      "Stock_Quantity": 79
+    },
+    {
+      "Product_ID": "P018",
+      "Product_Name": "SUNLIGHT DISHWASHING LIQUID",
+      "Category": "Household",
+      "Brand": "Sunlight",
+      "List_Price": 34.99,
+      "Supplier_ID": "S05",
+      "Supplier_Name": "Gauteng Household Traders",
+      "Stock_Quantity": 490
+    },
+    {
+      "Product_ID": "P019",
+      "Product_Name": "Handy Andy Cleaner",
+      "Category": "Household",
+      "Brand": "Handy Andy",
+      "List_Price": 31.99,
+      "Supplier_ID": "S05",
+      "Supplier_Name": "Gauteng Household Traders",
+      "Stock_Quantity": 52
+    },
+    {
+      "Product_ID": "P020",
+      "Product_Name": "Domestos Bleach",
+      "Category": "Household",
+      "Brand": "Domestos",
+      "List_Price": -10.0,
+      "Supplier_ID": "S05",
+      "Supplier_Name": "Gauteng Household Traders",
+      "Stock_Quantity": 194
+    },
+    {
+      "Product_ID": "P021",
+      "Product_Name": "Baby Soft Toilet Paper",
+      "Category": "household",
+      "Brand": "Baby Soft",
+      "List_Price": 79.99,
+      "Supplier_ID": "S05",
+      "Supplier_Name": "Gauteng Household Traders",
+      "Stock_Quantity": 183
+    },
+    {
+      "Product_ID": "P022",
+      "Product_Name": "Glad Refuse Bags",
+      "Category": "House Hold",
+      "Brand": "Glad",
+      "List_Price": 36.99,
+      "Supplier_ID": "S05",
+      "Supplier_Name": "Gauteng Household Traders",
+      "Stock_Quantity": 309
+    },
+    {
+      "Product_ID": "P023",
+      "Product_Name": "Doom Insect Spray",
+      "Category": "HOUSEHOLD ",
+      "Brand": "Doom",
+      "List_Price": 62.99,
+      "Supplier_ID": "S05",
+      "Supplier_Name": "Gauteng Household Traders",
+      "Stock_Quantity": 413
+    },
+    {
+      "Product_ID": "P024",
+      "Product_Name": "Sta-Soft Fabric Softener",
+      "Category": "House Hold",
+      "Brand": "Sta-Soft",
+      "List_Price": 54.99,
+      "Supplier_ID": "S05",
+      "Supplier_Name": "Gauteng Household Traders",
+      "Stock_Quantity": 373
+    },
+    {
+      "Product_ID": "P025",
+      "Product_Name": "COLGATE TOOTHPASTE",
+      "Category": "Personal Care",
+      "Brand": "Colgate",
+      "List_Price": 32.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 274
+    },
+    {
+      "Product_ID": "P026",
+      "Product_Name": "Lux Soap",
+      "Category": "Personal Care",
+      "Brand": "Lux",
+      "List_Price": 12.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": "498"
+    },
+    {
+      "Product_ID": "P027",
+      "Product_Name": "Vaseline Body Lotion",
+      "Category": "PersonalCare",
+      "Brand": "Vaseline",
+      "List_Price": 59.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 40
+    },
+    {
+      "Product_ID": "P028",
+      "Product_Name": "Nivea Roll On",
+      "Category": "Personal Care",
+      "Brand": "Nivea",
+      "List_Price": 44.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": "424"
+    },
+    {
+      "Product_ID": "P029",
+      "Product_Name": "Dettol Antiseptic Liquid",
+      "Category": "Personal Care",
+      "Brand": "Dettol",
+      "List_Price": "R54.99",
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 295
+    },
+    {
+      "Product_ID": "P030",
+      "Product_Name": "sunsilk shampoo",
+      "Category": "Personal Care",
+      "Brand": "Sunsilk",
+      "List_Price": 49.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 360
+    },
+    {
+      "Product_ID": "P031",
+      "Product_Name": "Dove Body Wash",
+      "Category": "Personal Care",
+      "Brand": "Dove",
+      "List_Price": 64.99,
+      "Supplier_ID": null,
+      "Supplier_Name": null,
+      "Stock_Quantity": 23
+    },
+    {
+      "Product_ID": "P032",
+      "Product_Name": "Rexona Deodorant",
+      "Category": "personal care",
+      "Brand": "Rexona",
+      "List_Price": 39.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 395
+    },
+    {
+      "Product_ID": "P033",
+      "Product_Name": "Rechargeable Lamp",
+      "Category": "Electronic ",
+      "Brand": "Eurolux",
+      "List_Price": 249.99,
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": 40
+    },
+    {
+      "Product_ID": "P034",
+      "Product_Name": "PORTABLE POWER BANK",
+      "Category": "Electronics",
+      "Brand": "Ellies",
+      "List_Price": 399.99,
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": 443
+    },
+    {
+      "Product_ID": "P035",
+      "Product_Name": "PHONE CHARGER",
+      "Category": "Electronics",
+      "Brand": "Ellies",
+      "List_Price": 149.99,
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": 194
+    },
+    {
+      "Product_ID": "P036",
+      "Product_Name": "Wired Earphones",
+      "Category": "Electronics",
+      "Brand": "Sony",
+      "List_Price": "R179.99",
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": 232
+    },
+    {
+      "Product_ID": "P037",
+      "Product_Name": "Bluetooth Speaker",
+      "Category": "Electronic ",
+      "Brand": "JBL",
+      "List_Price": 899.99,
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": 83
+    },
+    {
+      "Product_ID": "P038",
+      "Product_Name": "  Extension  Cord ",
+      "Category": "Electronics",
+      "Brand": "Eurolux",
+      "List_Price": 119.99,
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": 181
+    },
+    {
+      "Product_ID": "P039",
+      "Product_Name": "energy saver bulb",
+      "Category": "Electronics",
+      "Brand": "Osram",
+      "List_Price": 39.99,
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": 343
+    },
+    {
+      "Product_ID": "P040",
+      "Product_Name": "Solar Torch",
+      "Category": "Electronics",
+      "Brand": "Ellies",
+      "List_Price": 129.99,
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": "359"
+    },
+    {
+      "Product_ID": "P030",
+      "Product_Name": "sunsilk shampoo",
+      "Category": "Personal Care",
+      "Brand": "Sunsilk",
+      "List_Price": 49.99,
+      "Supplier_ID": "S04",
+      "Supplier_Name": "Cape Wholesale Distributors",
+      "Stock_Quantity": 360
+    },
+    {
+      "Product_ID": "P034",
+      "Product_Name": "PORTABLE POWER BANK",
+      "Category": "Electronics",
+      "Brand": "Ellies",
+      "List_Price": 399.99,
+      "Supplier_ID": "S06",
+      "Supplier_Name": "Karoo Electronics Importers",
+      "Stock_Quantity": 443
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+Transaction_ID,Transaction_Date,Branch,Customer_ID,Customer_Name,City,Province,Loyalty_Tier,Product_ID,Product_Name,Category,Brand,Supplier_Name,Payment_Method,Quantity,Unit_Price,Total_Sales
+TXN-100496,2025-01-03,Johannesburg,C0088,Kabelo Maseko,Johannesburg,Gauteng,Gold,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Card,2,54.99,109.98
+TXN-100214,2025-01-05,Durban,C0082,Lindiwe Venter,Durban,KwaZulu-Natal,Silver,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,SnapScan,1,27.99,27.99
+TXN-100214,2025-01-05,Durban,C0082,Lindiwe Venter,Durban,KwaZulu-Natal,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,SnapScan,2,39.99,79.98
+TXN-100214,2025-01-05,Durban,C0082,Lindiwe Venter,Durban,KwaZulu-Natal,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,SnapScan,4,12.99,51.96
+TXN-100123,2025-01-07,Cape Town,C0104,Annelie Molefe,Durban,KwaZulu-Natal,Silver,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,EFT,2,54.99,109.98
+TXN-100156,2025-01-11,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Cash,2,17.99,35.98
+TXN-100156,2025-01-11,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,2,11.69,23.38
+TXN-100179,2025-01-11,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Cash,1,26.99,26.99
+TXN-100179,2025-01-11,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Cash,2,31.99,63.98
+TXN-100345,2025-01-12,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,SnapScan,5,24.29,121.45
+TXN-100345,2025-01-12,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,SnapScan,2,49.99,99.98
+TXN-100176,2025-01-15,Durban,C0114,Bongani Mokoena,Johannesburg,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Unknown,4,31.99,127.96
+TXN-100176,2025-01-15,Durban,C0114,Bongani Mokoena,Johannesburg,Gauteng,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,2,39.99,79.98
+TXN-100264,2025-01-17,Cape Town,C0062,Karabo Khumalo,Johannesburg,Gauteng,Silver,P021,Baby Soft Toilet Paper,Household,Baby Soft,Gauteng Household Traders,EFT,3,79.99,239.97
+TXN-100076,2025-01-18,Durban,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,SnapScan,6,32.99,197.94
+TXN-100076,2025-01-18,Durban,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,SnapScan,3,24.99,74.97
+TXN-100396,2025-01-21,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,2,18.99,37.98
+TXN-100396,2025-01-21,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,1,24.99,24.99
+TXN-100260,2025-01-24,Pretoria,C0011,Imran Radebe,Durban,KwaZulu-Natal,Bronze,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Card,1,89.99,89.99
+TXN-100451,2025-01-24,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,3,39.99,119.97
+TXN-100451,2025-01-24,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100472,2025-01-24,Bloemfontein,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,SnapScan,3,27.99,83.97
+TXN-100472,2025-01-24,Bloemfontein,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,SnapScan,5,39.99,199.95
+TXN-100359,2025-01-25,Durban,C0042,Themba Dlamini,Johannesburg,Gauteng,Platinum,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,4,31.99,127.96
+TXN-100161,2025-01-27,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,SnapScan,1,36.99,36.99
+TXN-100106,2025-01-30,Pretoria,C0044,Pieter Baloyi,Pretoria,Gauteng,Bronze,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Cash,1,59.99,59.99
+TXN-100106,2025-01-30,Pretoria,C0044,Pieter Baloyi,Pretoria,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,1,12.99,12.99
+TXN-100308,2025-01-30,Pretoria,C0016,Thandi Mokoena,Pretoria,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,5,31.99,159.95
+TXN-100138,2025-01-31,Cape Town,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P036,Wired Earphones,Electronics,Sony,Karoo Electronics Importers,Card,1,179.99,179.99
+TXN-100243,2025-02-01,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P031,Dove Body Wash,Personal Care,Dove,Unknown,Cash,2,64.99,129.98
+TXN-100121,2025-02-02,Cape Town,C0052,Busisiwe Govender,Cape Town,Western Cape,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Cash,1,18.99,18.99
+TXN-100121,2025-02-02,Cape Town,C0052,Busisiwe Govender,Cape Town,Western Cape,Bronze,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Cash,1,39.99,39.99
+TXN-100362,2025-02-02,Pretoria,C0097,Kagiso Botha,Pretoria,Gauteng,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,SnapScan,2,37.99,75.98
+TXN-100362,2025-02-02,Pretoria,C0097,Kagiso Botha,Pretoria,Gauteng,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,SnapScan,1,32.99,32.99
+TXN-100426,2025-02-02,Cape Town,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,2,44.99,89.98
+TXN-100426,2025-02-02,Cape Town,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,1,27.99,27.99
+TXN-100426,2025-02-02,Unknown,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,1,31.99,31.99
+TXN-100273,2025-02-03,Cape Town,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Unknown,3,29.99,89.97
+TXN-100273,2025-02-03,Cape Town,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,EFT,2,54.99,109.98
+TXN-100273,2025-02-03,Cape Town,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,EFT,4,39.99,159.96
+TXN-100187,2025-02-04,Bloemfontein,C0046,Mpho Baloyi,Bloemfontein,Free State,Bronze,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,SnapScan,3,27.99,83.97
+TXN-100187,2025-02-04,Bloemfontein,C0046,Mpho Baloyi,Bloemfontein,Free State,Bronze,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,SnapScan,2,39.99,79.98
+TXN-100109,2025-02-05,Pretoria,C0020,Kagiso Mokoena,Johannesburg,Gauteng,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Cash,1,17.99,17.99
+TXN-100265,2025-02-05,Pretoria,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,SnapScan,2,39.99,79.98
+TXN-100418,2025-02-05,Johannesburg,C0067,David Naidoo,Durban,KwaZulu-Natal,Bronze,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,SnapScan,3,59.99,179.97
+TXN-100053,2025-02-06,Johannesburg,C0009,Imran Radebe,Johannesburg,Gauteng,Platinum,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,EFT,2,54.99,109.98
+TXN-100053,2025-02-06,Johannesburg,C0009,Imran Radebe,Johannesburg,Gauteng,Platinum,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,EFT,1,12.99,12.99
+TXN-100053,2025-02-06,Johannesburg,C0009,Imran Radebe,Johannesburg,Gauteng,Platinum,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,EFT,1,129.99,129.99
+TXN-100283,2025-02-06,Johannesburg,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,EFT,1,12.99,12.99
+TXN-100444,2025-02-07,Bloemfontein,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,6,37.99,227.94
+TXN-100470,2025-02-07,Johannesburg,C0042,Themba Dlamini,Johannesburg,Gauteng,Platinum,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,SnapScan,3,31.99,95.97
+TXN-100044,2025-02-08,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Cash,1,49.99,49.99
+TXN-100044,2025-02-08,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Cash,4,31.99,127.96
+TXN-100055,2025-02-10,Pretoria,C0062,Karabo Khumalo,Johannesburg,Gauteng,Silver,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Cash,6,36.99,221.94
+TXN-100055,2025-02-10,Pretoria,C0062,Karabo Khumalo,Johannesburg,Gauteng,Silver,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Cash,2,49.99,99.98
+TXN-100141,2025-02-12,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Cash,3,36.99,110.97
+TXN-100141,2025-02-12,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Cash,2,29.99,59.98
+TXN-100302,2025-02-12,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,2,28.99,57.98
+TXN-100457,2025-02-12,Cape Town,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Cash,2,62.99,125.98
+TXN-100385,2025-02-14,Johannesburg,C0080,Busisiwe Mahlangu,Johannesburg,Gauteng,Gold,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Card,3,49.49,148.47
+TXN-100385,2025-02-14,Johannesburg,C0080,Busisiwe Mahlangu,Johannesburg,Gauteng,Gold,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,2,27.99,55.98
+TXN-100468,2025-02-14,Johannesburg,C0009,Imran Radebe,Johannesburg,Gauteng,Platinum,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,1,49.99,49.99
+TXN-100497,2025-02-17,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Cash,4,40.49,161.96
+TXN-100032,2025-02-18,Pretoria,C0105,Tshepo Mthembu,Cape Town,Western Cape,Gold,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,2,129.99,259.98
+TXN-100181,2025-02-18,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,2,27.99,55.98
+TXN-100241,2025-02-18,Cape Town,C0095,Andile Botha,Pretoria,Gauteng,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Unknown,1,12.99,12.99
+TXN-100241,2025-02-18,Cape Town,C0095,Andile Botha,Pretoria,Gauteng,Silver,P037,Bluetooth Speaker,Electronics,JBL,Karoo Electronics Importers,EFT,1,809.99,809.99
+TXN-100456,2025-02-19,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,EFT,1,12.99,12.99
+TXN-100124,2025-02-22,Johannesburg,C0116,Megan Govender,Johannesburg,Gauteng,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,1,39.99,39.99
+TXN-100052,2025-02-24,Johannesburg,C0106,Bongani Sithole,Unknown,Gauteng,Bronze,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,3,16.99,50.97
+TXN-100052,2025-02-24,Johannesburg,C0106,Bongani Sithole,Unknown,Gauteng,Bronze,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,6,32.99,197.94
+TXN-100428,2025-02-24,Durban,C0054,Kyle Jacobs,Pretoria,Gauteng,Platinum,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,EFT,6,54.99,329.94
+TXN-100182,2025-02-25,Johannesburg,C0064,Andile Venter,Johannesburg,Gauteng,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,EFT,1,53.99,53.99
+TXN-100363,2025-02-25,Durban,C0012,Mpho Van Wyk,Durban,KwaZulu-Natal,Bronze,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,EFT,2,24.99,49.98
+TXN-100363,2025-02-25,Durban,C0012,Mpho Van Wyk,Durban,KwaZulu-Natal,Bronze,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,EFT,1,32.99,32.99
+TXN-100363,2025-02-25,Durban,C0012,Mpho Van Wyk,Durban,KwaZulu-Natal,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,EFT,3,12.99,38.97
+TXN-100502,2025-02-25,Pretoria,C0010,Zanele Molefe,Pretoria,Gauteng,Platinum,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,1,37.99,37.99
+TXN-100502,2025-02-25,Pretoria,C0010,Zanele Molefe,Pretoria,Gauteng,Platinum,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Card,1,89.99,89.99
+TXN-100502,2025-02-25,Pretoria,C0010,Zanele Molefe,Pretoria,Gauteng,Platinum,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,4,12.99,51.96
+TXN-100131,2025-02-26,Durban,C0076,Kagiso Adams,Pretoria,Gauteng,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Cash,3,37.99,113.97
+TXN-100131,2025-02-26,Durban,C0076,Kagiso Adams,Pretoria,Gauteng,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Cash,4,36.99,147.96
+TXN-100023,2025-02-28,Durban,C0092,Kagiso Mokoena,Durban,KwaZulu-Natal,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,SnapScan,2,29.99,59.98
+TXN-100023,2025-02-28,Durban,C0092,Kagiso Mokoena,Durban,KwaZulu-Natal,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,SnapScan,1,12.99,12.99
+TXN-100503,2025-02-28,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,6,12.99,77.94
+TXN-100307,2025-03-02,Bloemfontein,C0025,Kabelo Molefe,Bloemfontein,Free State,Bronze,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,3,39.99,119.97
+TXN-100307,2025-03-02,Bloemfontein,C0025,Kabelo Molefe,Bloemfontein,Free State,Bronze,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Card,1,89.99,89.99
+TXN-100237,2025-03-03,Johannesburg,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Cash,1,16.99,16.99
+TXN-100332,2025-03-03,Pretoria,C0016,Thandi Mokoena,Pretoria,Gauteng,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,6,18.99,113.94
+TXN-100360,2025-03-04,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Cash,2,16.99,33.98
+TXN-100422,2025-03-04,Durban,Unknown,Unknown,Unknown,Unknown,Unknown,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,1,27.99,27.99
+TXN-100002,2025-03-05,Durban,C0047,Kagiso Mthembu,Johannesburg,Gauteng,Gold,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Cash,4,27.99,111.96
+TXN-100002,2025-03-05,Durban,C0047,Kagiso Mthembu,Johannesburg,Gauteng,Gold,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Cash,1,89.99,89.99
+TXN-100002,2025-03-05,Durban,C0047,Kagiso Mthembu,Johannesburg,Gauteng,Gold,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Cash,6,49.99,299.94
+TXN-100054,2025-03-07,Cape Town,C0070,Kabelo Sithole,Cape Town,Western Cape,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,4,31.99,127.96
+TXN-100166,2025-03-07,Johannesburg,C0032,Sarah Mabena,Johannesburg,Gauteng,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Cash,4,44.99,179.96
+TXN-100166,2025-03-07,Johannesburg,C0032,Sarah Mabena,Johannesburg,Gauteng,Bronze,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Cash,2,129.99,259.98
+TXN-100095,2025-03-08,Pretoria,C0016,Thandi Mokoena,Pretoria,Gauteng,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,SnapScan,1,17.99,17.99
+TXN-100095,2025-03-08,Pretoria,C0016,Thandi Mokoena,Pretoria,Gauteng,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,SnapScan,3,12.99,38.97
+TXN-100242,2025-03-09,Johannesburg,C0036,Kagiso Govender,Johannesburg,Gauteng,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,SnapScan,2,24.99,49.98
+TXN-100315,2025-03-09,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,2,29.99,59.98
+TXN-100467,2025-03-09,Johannesburg,C0106,Bongani Sithole,Unknown,Gauteng,Bronze,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Unknown,1,89.99,89.99
+TXN-100467,2025-03-09,Johannesburg,C0106,Bongani Sithole,Unknown,Gauteng,Bronze,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100493,2025-03-10,Bloemfontein,C0046,Mpho Baloyi,Bloemfontein,Free State,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,SnapScan,2,17.99,35.98
+TXN-100493,2025-03-10,Bloemfontein,C0046,Mpho Baloyi,Bloemfontein,Free State,Bronze,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,SnapScan,2,31.99,63.98
+TXN-100512,2025-03-10,Bloemfontein,C0064,Andile Venter,Johannesburg,Gauteng,Silver,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Cash,1,62.99,62.99
+TXN-100085,2025-03-11,Pretoria,C0044,Pieter Baloyi,Pretoria,Gauteng,Bronze,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Cash,2,249.99,499.98
+TXN-100208,2025-03-12,Pretoria,C0049,Bongani Baloyi,Cape Town,Western Cape,Gold,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,SnapScan,1,31.99,31.99
+TXN-100476,2025-03-13,Durban,C0107,Vusi Du Toit,Durban,KwaZulu-Natal,Silver,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,6,34.99,209.94
+TXN-100089,2025-03-18,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,EFT,3,24.99,74.97
+TXN-100089,2025-03-18,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,EFT,2,39.99,79.98
+TXN-100395,2025-03-19,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P034,Portable Power Bank,Electronics,Ellies,Karoo Electronics Importers,Card,1,399.99,399.99
+TXN-100429,2025-03-19,Durban,C0074,Tumelo Patel,Durban,KwaZulu-Natal,Gold,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,6,36.99,221.94
+TXN-100429,2025-03-19,Durban,C0074,Tumelo Patel,Durban,KwaZulu-Natal,Gold,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,1,129.99,129.99
+TXN-100074,2025-03-22,Johannesburg,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,EFT,1,26.99,26.99
+TXN-100074,2025-03-22,Johannesburg,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,EFT,1,12.99,12.99
+TXN-100074,2025-03-22,Johannesburg,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,EFT,1,54.99,54.99
+TXN-100125,2025-03-22,Cape Town,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Cash,1,16.99,16.99
+TXN-100125,2025-03-22,Cape Town,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,1,28.99,28.99
+TXN-100202,2025-03-22,Johannesburg,C0006,Nokuthula Mabena,Johannesburg,Gauteng,Bronze,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,SnapScan,1,129.99,129.99
+TXN-100403,2025-03-22,Cape Town,C0053,Palesa Jacobs,Cape Town,Western Cape,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,4,28.99,115.96
+TXN-100465,2025-03-22,Johannesburg,C0053,Palesa Jacobs,Cape Town,Western Cape,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,2,36.99,73.98
+TXN-100465,2025-03-22,Johannesburg,C0053,Palesa Jacobs,Cape Town,Western Cape,Bronze,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Card,3,32.99,98.97
+TXN-100171,2025-03-23,Johannesburg,C0112,Karabo Maseko,Unknown,Western Cape,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,5,29.99,149.95
+TXN-100481,2025-03-26,Johannesburg,C0042,Themba Dlamini,Johannesburg,Gauteng,Platinum,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,2,27.99,55.98
+TXN-100226,2025-03-27,Pretoria,C0097,Kagiso Botha,Pretoria,Gauteng,Silver,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,Cash,2,39.99,79.98
+TXN-100193,2025-03-29,Cape Town,C0012,Mpho Van Wyk,Durban,KwaZulu-Natal,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,2,18.99,37.98
+TXN-100343,2025-03-29,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,EFT,2,89.99,179.98
+TXN-100072,2025-03-30,Unknown,C0105,Tshepo Mthembu,Cape Town,Western Cape,Gold,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,EFT,3,62.99,188.97
+TXN-100072,2025-03-30,Cape Town,C0105,Tshepo Mthembu,Cape Town,Western Cape,Gold,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,EFT,1,32.99,32.99
+TXN-100432,2025-03-30,Johannesburg,C0020,Kagiso Mokoena,Johannesburg,Gauteng,Bronze,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,EFT,1,39.99,39.99
+TXN-100269,2025-03-31,Pretoria,C0106,Bongani Sithole,Unknown,Gauteng,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,1,33.29,33.29
+TXN-100269,2025-03-31,Pretoria,C0106,Bongani Sithole,Unknown,Gauteng,Bronze,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,2,16.99,33.98
+TXN-100269,2025-03-31,Pretoria,C0106,Bongani Sithole,Unknown,Gauteng,Bronze,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,3,37.99,113.97
+TXN-100479,2025-03-31,Pretoria,C0016,Thandi Mokoena,Pretoria,Gauteng,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,5,59.99,299.95
+TXN-100062,2025-04-04,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,SnapScan,5,59.99,299.95
+TXN-100062,2025-04-04,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,SnapScan,1,39.99,39.99
+TXN-100300,2025-04-04,Durban,C0001,Nomsa Kruger,Unknown,KwaZulu-Natal,Silver,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Card,4,44.99,179.96
+TXN-100163,2025-04-07,Durban,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,SnapScan,5,26.99,134.95
+TXN-100211,2025-04-07,Johannesburg,C0026,Karabo Mthembu,Pretoria,Gauteng,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,2,18.99,37.98
+TXN-100480,2025-04-07,Cape Town,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,1,39.99,39.99
+TXN-100480,2025-04-07,Cape Town,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,4,37.99,151.96
+TXN-100168,2025-04-08,Johannesburg,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Cash,6,29.99,179.94
+TXN-100168,2025-04-08,Johannesburg,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Cash,1,119.99,119.99
+TXN-100330,2025-04-08,Pretoria,C0054,Kyle Jacobs,Pretoria,Gauteng,Platinum,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,SnapScan,1,31.99,31.99
+TXN-100334,2025-04-08,Pretoria,C0016,Thandi Mokoena,Pretoria,Gauteng,Silver,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Cash,3,34.99,104.97
+TXN-100276,2025-04-09,Johannesburg,C0039,Rajesh Baloyi,Johannesburg,Gauteng,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,EFT,1,40.49,40.49
+TXN-100350,2025-04-10,Durban,C0001,Nomsa Kruger,Unknown,KwaZulu-Natal,Silver,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,3,16.99,50.97
+TXN-100350,2025-04-10,Durban,C0001,Nomsa Kruger,Unknown,KwaZulu-Natal,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,1,12.99,12.99
+TXN-100205,2025-04-12,Johannesburg,C0097,Kagiso Botha,Pretoria,Gauteng,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,EFT,3,32.99,98.97
+TXN-100407,2025-04-12,Cape Town,C0019,Priya Dlamini,Cape Town,Western Cape,Gold,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,1,26.99,26.99
+TXN-100227,2025-04-13,Pretoria,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P021,Baby Soft Toilet Paper,Household,Baby Soft,Gauteng Household Traders,EFT,5,79.99,399.95
+TXN-100449,2025-04-14,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,EFT,4,59.99,239.96
+TXN-100102,2025-04-15,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,SnapScan,2,40.49,80.98
+TXN-100102,2025-04-15,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,SnapScan,3,31.99,95.97
+TXN-100473,2025-04-15,Pretoria,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,SnapScan,1,26.99,26.99
+TXN-100473,2025-04-15,Pretoria,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,SnapScan,1,59.99,59.99
+TXN-100473,2025-04-15,Pretoria,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P036,Wired Earphones,Electronics,Sony,Karoo Electronics Importers,SnapScan,1,179.99,179.99
+TXN-100384,2025-04-19,Durban,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,3,34.99,104.97
+TXN-100384,2025-04-19,Durban,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,1,53.99,53.99
+TXN-100164,2025-04-21,Bloemfontein,C0055,Rajesh Baloyi,Bloemfontein,Free State,Platinum,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,3,36.99,110.97
+TXN-100164,2025-04-21,Bloemfontein,C0055,Rajesh Baloyi,Bloemfontein,Free State,Platinum,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,2,37.99,75.98
+TXN-100164,2025-04-21,Bloemfontein,C0055,Rajesh Baloyi,Bloemfontein,Free State,Platinum,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,1,149.99,149.99
+TXN-100310,2025-04-21,Pretoria,C0094,Mpho Pillay,Pretoria,Gauteng,Gold,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Card,2,62.99,125.98
+TXN-100351,2025-04-21,Durban,C0012,Mpho Van Wyk,Durban,KwaZulu-Natal,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,1,28.99,28.99
+TXN-100354,2025-04-22,Pretoria,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,2,26.99,53.98
+TXN-100354,2025-04-22,Pretoria,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100405,2025-04-22,Cape Town,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,5,12.99,64.95
+TXN-100442,2025-04-22,Pretoria,C0050,Ruan Cele,Pretoria,Gauteng,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,SnapScan,2,18.99,37.98
+TXN-100199,2025-04-24,Pretoria,C0111,Mpho Sithole,Unknown,Gauteng,Platinum,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,EFT,4,34.99,139.96
+TXN-100199,2025-04-24,Pretoria,C0111,Mpho Sithole,Unknown,Gauteng,Platinum,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,EFT,1,54.99,54.99
+TXN-100199,2025-04-24,Pretoria,C0999,Unknown,Unknown,Unknown,Unknown,P031,Dove Body Wash,Personal Care,Dove,Unknown,EFT,1,64.99,64.99
+TXN-100461,2025-04-24,Cape Town,C0075,Karabo Van Wyk,Durban,KwaZulu-Natal,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,4,36.99,147.96
+TXN-100096,2025-04-25,Durban,C0029,Kyle Naidoo,Durban,KwaZulu-Natal,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,1,28.99,28.99
+TXN-100096,2025-04-25,Durban,C0029,Kyle Naidoo,Durban,KwaZulu-Natal,Bronze,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Card,1,119.99,119.99
+TXN-100238,2025-04-25,Cape Town,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,EFT,5,44.99,224.95
+TXN-100238,2025-04-25,Cape Town,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,EFT,3,37.99,113.97
+TXN-100238,2025-04-25,Cape Town,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,EFT,3,54.99,164.97
+TXN-100060,2025-04-26,Cape Town,C0017,Craig Cele,Cape Town,Western Cape,Silver,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Cash,2,59.99,119.98
+TXN-100258,2025-04-26,Johannesburg,C0084,Chantelle Sithole,Johannesburg,Gauteng,Silver,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Card,2,62.99,125.98
+TXN-100397,2025-04-26,Durban,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Card,4,49.99,199.96
+TXN-100397,2025-04-26,Durban,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,2,29.99,59.98
+TXN-100397,2025-04-26,Durban,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,1,49.99,49.99
+TXN-100100,2025-04-27,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Card,1,44.99,44.99
+TXN-100041,2025-05-02,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P034,Portable Power Bank,Electronics,Ellies,Karoo Electronics Importers,Card,1,399.99,399.99
+TXN-100236,2025-05-02,Johannesburg,C0056,Nomsa Dlamini,Johannesburg,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,4,31.99,127.96
+TXN-100048,2025-05-03,Durban,C0113,Megan Botha,Durban,KwaZulu-Natal,Silver,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,SnapScan,1,26.99,26.99
+TXN-100367,2025-05-04,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,Card,4,54.99,219.96
+TXN-100011,2025-05-05,Johannesburg,C0008,Heinrich Naidoo,Johannesburg,Gauteng,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,2,17.99,35.98
+TXN-100013,2025-05-05,Durban,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Cash,1,39.99,39.99
+TXN-100110,2025-05-05,Cape Town,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Cash,2,54.99,109.98
+TXN-100198,2025-05-05,Cape Town,C0049,Bongani Baloyi,Cape Town,Western Cape,Gold,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,1,39.99,39.99
+TXN-100057,2025-05-06,Cape Town,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,SnapScan,1,26.99,26.99
+TXN-100278,2025-05-06,Pretoria,C0036,Kagiso Govender,Johannesburg,Gauteng,Silver,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Card,2,49.99,99.98
+TXN-100278,2025-05-06,Pretoria,C0036,Kagiso Govender,Johannesburg,Gauteng,Silver,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,1,34.99,34.99
+TXN-100430,2025-05-06,Pretoria,C0097,Kagiso Botha,Pretoria,Gauteng,Silver,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,SnapScan,1,49.99,49.99
+TXN-100081,2025-05-08,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,1,27.99,27.99
+TXN-100289,2025-05-08,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Card,5,54.99,274.95
+TXN-100289,2025-05-08,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Card,2,54.99,109.98
+TXN-100159,2025-05-09,Durban,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,EFT,1,18.99,18.99
+TXN-100167,2025-05-09,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,2,26.99,53.98
+TXN-100167,2025-05-09,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,Card,2,54.99,109.98
+TXN-100201,2025-05-10,Cape Town,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,SnapScan,1,119.99,119.99
+TXN-100197,2025-05-11,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,SnapScan,1,29.69,29.69
+TXN-100197,2025-05-11,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,SnapScan,5,34.99,174.95
+TXN-100458,2025-05-11,Johannesburg,C0005,Kyle Patel,Johannesburg,Gauteng,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,1,29.99,29.99
+TXN-100458,2025-05-11,Johannesburg,C0005,Kyle Patel,Johannesburg,Gauteng,Bronze,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,1,249.99,249.99
+TXN-100082,2025-05-12,Pretoria,C0026,Karabo Mthembu,Pretoria,Gauteng,Bronze,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,5,32.99,164.95
+TXN-100423,2025-05-12,Johannesburg,C0030,Kagiso Jacobs,Johannesburg,Gauteng,Silver,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Cash,5,44.99,224.95
+TXN-100111,2025-05-13,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,6,29.99,179.94
+TXN-100111,2025-05-13,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,2,12.99,25.98
+TXN-100401,2025-05-14,Durban,Unknown,Unknown,Unknown,Unknown,Unknown,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,1,31.99,31.99
+TXN-100213,2025-05-15,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,EFT,3,31.99,95.97
+TXN-100213,2025-05-15,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P031,Dove Body Wash,Personal Care,Dove,Unknown,EFT,1,64.99,64.99
+TXN-100290,2025-05-15,Pretoria,C0070,Kabelo Sithole,Cape Town,Western Cape,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,3,36.99,110.97
+TXN-100400,2025-05-15,Johannesburg,C0079,Yusuf Du Toit,Johannesburg,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,3,12.99,38.97
+TXN-100316,2025-05-16,Johannesburg,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Cash,1,17.99,17.99
+TXN-100316,2025-05-16,Johannesburg,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Cash,2,62.99,125.98
+TXN-100324,2025-05-16,Pretoria,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Cash,3,26.99,80.97
+TXN-100285,2025-05-17,Johannesburg,C0114,Bongani Mokoena,Johannesburg,Gauteng,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,5,24.99,124.95
+TXN-100285,2025-05-17,Johannesburg,C0114,Bongani Mokoena,Johannesburg,Gauteng,Silver,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Card,1,119.99,119.99
+TXN-100349,2025-05-19,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,2,12.99,25.98
+TXN-100431,2025-05-19,Durban,C0092,Kagiso Mokoena,Durban,KwaZulu-Natal,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,3,18.99,56.97
+TXN-100431,2025-05-19,Durban,C0092,Kagiso Mokoena,Durban,KwaZulu-Natal,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,1,26.99,26.99
+TXN-100064,2025-05-20,Johannesburg,C0084,Chantelle Sithole,Johannesburg,Gauteng,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,1,17.99,17.99
+TXN-100058,2025-05-21,Bloemfontein,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Cash,1,29.99,29.99
+TXN-100175,2025-05-21,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Cash,1,44.99,44.99
+TXN-100175,2025-05-21,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,2,28.99,57.98
+TXN-100299,2025-05-21,Cape Town,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Cash,1,62.99,62.99
+TXN-100380,2025-05-23,Durban,C0103,Chantelle Adams,Durban,KwaZulu-Natal,Gold,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,SnapScan,1,17.99,17.99
+TXN-100454,2025-05-23,Durban,C0074,Tumelo Patel,Durban,KwaZulu-Natal,Gold,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Cash,3,17.99,53.97
+TXN-100204,2025-05-25,Johannesburg,C0030,Kagiso Jacobs,Johannesburg,Gauteng,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,3,17.99,53.97
+TXN-100204,2025-05-25,Johannesburg,C0030,Kagiso Jacobs,Johannesburg,Gauteng,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,6,36.99,221.94
+TXN-100325,2025-05-26,Johannesburg,C0081,Zodwa Du Toit,Johannesburg,Gauteng,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Cash,1,39.99,39.99
+TXN-100092,2025-05-27,Cape Town,C0087,Annelie Zulu,Cape Town,Western Cape,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Cash,1,26.99,26.99
+TXN-100092,2025-05-27,Cape Town,C0087,Annelie Zulu,Cape Town,Western Cape,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,1,28.99,28.99
+TXN-100165,2025-05-29,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Card,2,53.99,107.98
+TXN-100252,2025-05-29,Johannesburg,C0022,Karabo Botha,Johannesburg,Gauteng,Bronze,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,3,59.99,179.97
+TXN-100434,2025-05-29,Johannesburg,C0006,Nokuthula Mabena,Johannesburg,Gauteng,Bronze,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,1,149.99,149.99
+TXN-100374,2025-05-30,Pretoria,C0014,Thabo Naidoo,Pretoria,Gauteng,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Cash,3,17.99,53.97
+TXN-100374,2025-05-30,Pretoria,C0014,Thabo Naidoo,Pretoria,Gauteng,Bronze,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Cash,3,89.99,269.97
+TXN-100020,2025-05-31,Cape Town,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,2,36.99,73.98
+TXN-100033,2025-05-31,Johannesburg,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,2,18.99,37.98
+TXN-100033,2025-05-31,Johannesburg,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,3,26.99,80.97
+TXN-100033,2025-05-31,Johannesburg,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Card,3,44.99,134.97
+TXN-100421,2025-05-31,Johannesburg,C0092,Kagiso Mokoena,Durban,KwaZulu-Natal,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Unknown,3,18.99,56.97
+TXN-100393,2025-06-03,Pretoria,C0044,Pieter Baloyi,Pretoria,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,2,12.99,25.98
+TXN-100206,2025-06-05,Pretoria,C0054,Kyle Jacobs,Pretoria,Gauteng,Platinum,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,2,26.99,53.98
+TXN-100206,2025-06-05,Pretoria,C0054,Kyle Jacobs,Pretoria,Gauteng,Platinum,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,5,12.99,64.95
+TXN-100445,2025-06-07,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,SnapScan,1,17.99,17.99
+TXN-100090,2025-06-09,Johannesburg,C0098,Rajesh Cele,Bloemfontein,Free State,Silver,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Card,5,53.99,269.95
+TXN-100090,2025-06-09,Johannesburg,C0098,Rajesh Cele,Bloemfontein,Free State,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Unknown,1,59.99,59.99
+TXN-100267,2025-06-09,Cape Town,C0034,Pieter Nkosi,Cape Town,Western Cape,Bronze,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,2,31.99,63.98
+TXN-100267,2025-06-09,Cape Town,C0034,Pieter Nkosi,Cape Town,Western Cape,Bronze,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Card,1,89.99,89.99
+TXN-100318,2025-06-10,Durban,C0107,Vusi Du Toit,Durban,KwaZulu-Natal,Silver,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,1,16.99,16.99
+TXN-100328,2025-06-10,Pretoria,C0065,Busisiwe Van Wyk,Cape Town,Western Cape,Silver,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,2,27.99,55.98
+TXN-100025,2025-06-11,Cape Town,C0100,Thandi Botha,Cape Town,Western Cape,Gold,P034,Portable Power Bank,Electronics,Ellies,Karoo Electronics Importers,Card,1,399.99,399.99
+TXN-100249,2025-06-11,Pretoria,C0057,Sarah Mahlangu,Pretoria,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,2,12.99,25.98
+TXN-100281,2025-06-13,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,SnapScan,5,54.99,274.95
+TXN-100347,2025-06-13,Johannesburg,C0108,Palesa Naidoo,Johannesburg,Gauteng,Silver,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Cash,3,49.99,149.97
+TXN-100371,2025-06-13,Cape Town,C0028,Naledi Moyo,Cape Town,Western Cape,Bronze,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,5,39.99,199.95
+TXN-100235,2025-06-14,Cape Town,C0028,Naledi Moyo,Cape Town,Western Cape,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,3,28.99,86.97
+TXN-100460,2025-06-14,Pretoria,C0016,Thandi Mokoena,Pretoria,Gauteng,Silver,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,EFT,1,26.99,26.99
+TXN-100357,2025-06-16,Johannesburg,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,3,49.99,149.97
+TXN-100357,2025-06-16,Johannesburg,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P037,Bluetooth Speaker,Electronics,JBL,Karoo Electronics Importers,Card,1,899.99,899.99
+TXN-100507,2025-06-16,Pretoria,C0080,Busisiwe Mahlangu,Johannesburg,Gauteng,Gold,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,1,17.99,17.99
+TXN-100507,2025-06-16,Pretoria,C0080,Busisiwe Mahlangu,Johannesburg,Gauteng,Gold,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Card,2,89.99,179.98
+TXN-100154,2025-06-17,Johannesburg,C0036,Kagiso Govender,Johannesburg,Gauteng,Silver,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,EFT,1,36.99,36.99
+TXN-100154,2025-06-17,Johannesburg,C0036,Kagiso Govender,Johannesburg,Gauteng,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,EFT,1,24.99,24.99
+TXN-100154,2025-06-17,Johannesburg,C0036,Kagiso Govender,Johannesburg,Gauteng,Silver,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,EFT,1,119.99,119.99
+TXN-100031,2025-06-18,Cape Town,C0112,Karabo Maseko,Unknown,Western Cape,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,SnapScan,3,17.99,53.97
+TXN-100031,2025-06-18,Cape Town,C0112,Karabo Maseko,Unknown,Western Cape,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,SnapScan,1,18.99,18.99
+TXN-100031,2025-06-18,Cape Town,C0112,Karabo Maseko,Unknown,Western Cape,Bronze,P021,Baby Soft Toilet Paper,Household,Baby Soft,Gauteng Household Traders,SnapScan,3,79.99,239.97
+TXN-100137,2025-06-19,Durban,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,4,36.99,147.96
+TXN-100137,2025-06-19,Durban,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,1,17.99,17.99
+TXN-100158,2025-06-19,Pretoria,C0033,Fatima Mthembu,Pretoria,Gauteng,Gold,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,4,28.99,115.96
+TXN-100459,2025-06-19,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Cash,4,34.99,139.96
+TXN-100271,2025-06-21,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,2,31.99,63.98
+TXN-100271,2025-06-21,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,3,35.99,107.97
+TXN-100271,2025-06-21,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Card,1,44.99,44.99
+TXN-100297,2025-06-23,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,SnapScan,1,44.99,44.99
+TXN-100174,2025-06-25,Bloemfontein,C0098,Rajesh Cele,Bloemfontein,Free State,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,1,36.99,36.99
+TXN-100174,2025-06-25,Bloemfontein,C0098,Rajesh Cele,Bloemfontein,Free State,Silver,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Card,1,56.69,56.69
+TXN-100222,2025-06-25,Durban,C0082,Lindiwe Venter,Durban,KwaZulu-Natal,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Cash,1,59.99,59.99
+TXN-100050,2025-06-26,Unknown,C0010,Zanele Molefe,Pretoria,Gauteng,Platinum,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Card,1,54.99,54.99
+TXN-100050,2025-06-26,Pretoria,C0010,Zanele Molefe,Pretoria,Gauteng,Platinum,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Card,2,44.99,89.98
+TXN-100317,2025-06-29,Bloemfontein,C0025,Kabelo Molefe,Bloemfontein,Free State,Bronze,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,SnapScan,3,56.69,170.07
+TXN-100484,2025-06-29,Cape Town,C0043,Zanele Le Roux,Cape Town,Western Cape,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,2,28.99,57.98
+TXN-100059,2025-06-30,Bloemfontein,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,2,16.99,33.98
+TXN-100059,2025-06-30,Bloemfontein,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,1,27.99,27.99
+TXN-100059,2025-06-30,Bloemfontein,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,2,59.99,119.98
+TXN-100040,2025-07-01,Pretoria,C0044,Pieter Baloyi,Pretoria,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,EFT,2,12.99,25.98
+TXN-100028,2025-07-02,Cape Town,C0100,Thandi Botha,Cape Town,Western Cape,Gold,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,SnapScan,4,36.99,147.96
+TXN-100065,2025-07-02,Cape Town,C0034,Pieter Nkosi,Cape Town,Western Cape,Bronze,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,2,39.99,79.98
+TXN-100474,2025-07-02,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,3,49.99,149.97
+TXN-100320,2025-07-03,Johannesburg,C0021,Themba Van Wyk,Johannesburg,Gauteng,Gold,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,EFT,2,32.99,65.98
+TXN-100288,2025-07-04,Johannesburg,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,1,34.99,34.99
+TXN-100288,2025-07-04,Johannesburg,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,1,129.99,129.99
+TXN-100466,2025-07-04,Pretoria,C0054,Kyle Jacobs,Pretoria,Gauteng,Platinum,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,3,34.19,102.57
+TXN-100036,2025-07-06,Cape Town,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,SnapScan,2,89.99,179.98
+TXN-100293,2025-07-08,Durban,C0050,Ruan Cele,Pretoria,Gauteng,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,EFT,3,17.99,53.97
+TXN-100471,2025-07-08,Pretoria,C0120,Naledi Molefe,Bloemfontein,Free State,Gold,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,1,31.99,31.99
+TXN-100485,2025-07-09,Unknown,C0033,Fatima Mthembu,Pretoria,Gauteng,Gold,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,5,26.99,134.95
+TXN-100485,2025-07-09,Pretoria,C0033,Fatima Mthembu,Pretoria,Gauteng,Gold,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,4,31.99,127.96
+TXN-100485,2025-07-09,Pretoria,C0033,Fatima Mthembu,Pretoria,Gauteng,Gold,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,2,37.99,75.98
+TXN-100313,2025-07-13,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Unknown,1,44.99,44.99
+TXN-100513,2025-07-14,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,2,17.99,35.98
+TXN-100078,2025-07-16,Bloemfontein,C0112,Karabo Maseko,Unknown,Western Cape,Bronze,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,SnapScan,1,44.99,44.99
+TXN-100078,2025-07-16,Bloemfontein,C0112,Karabo Maseko,Unknown,Western Cape,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,SnapScan,1,29.99,29.99
+TXN-100190,2025-07-16,Bloemfontein,C0106,Bongani Sithole,Unknown,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,2,12.99,25.98
+TXN-100388,2025-07-16,Johannesburg,C0072,Nokuthula Van Wyk,Johannesburg,Gauteng,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,4,18.99,75.96
+TXN-100406,2025-07-16,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,1,36.99,36.99
+TXN-100027,2025-07-19,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,2,28.99,57.98
+TXN-100027,2025-07-19,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Cash,4,37.99,151.96
+TXN-100027,2025-07-19,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Cash,1,39.99,39.99
+TXN-100274,2025-07-19,Cape Town,C0043,Zanele Le Roux,Cape Town,Western Cape,Bronze,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100274,2025-07-19,Cape Town,C0043,Zanele Le Roux,Cape Town,Western Cape,Bronze,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,1,129.99,129.99
+TXN-100319,2025-07-20,Cape Town,C0065,Busisiwe Van Wyk,Cape Town,Western Cape,Silver,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Card,1,49.99,49.99
+TXN-100147,2025-07-21,Cape Town,C0043,Zanele Le Roux,Cape Town,Western Cape,Bronze,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,1,149.99,149.99
+TXN-100136,2025-07-22,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Cash,1,37.99,37.99
+TXN-100225,2025-07-22,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,2,37.99,75.98
+TXN-100225,2025-07-22,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,4,31.99,127.96
+TXN-100005,2025-07-23,Pretoria,C0033,Fatima Mthembu,Pretoria,Gauteng,Gold,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,1,129.99,129.99
+TXN-100049,2025-07-23,Johannesburg,C0064,Andile Venter,Johannesburg,Gauteng,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,2,36.99,73.98
+TXN-100049,2025-07-23,Johannesburg,C0064,Andile Venter,Johannesburg,Gauteng,Silver,P034,Portable Power Bank,Electronics,Ellies,Karoo Electronics Importers,Card,1,359.99,359.99
+TXN-100425,2025-07-23,Bloemfontein,C0007,Mpho Baloyi,Bloemfontein,Free State,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,2,26.99,53.98
+TXN-100230,2025-07-24,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,EFT,1,54.99,54.99
+TXN-100419,2025-07-24,Cape Town,C0017,Craig Cele,Cape Town,Western Cape,Silver,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,1,34.99,34.99
+TXN-100419,2025-07-24,Cape Town,C0017,Craig Cele,Cape Town,Western Cape,Silver,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,3,49.99,149.97
+TXN-100305,2025-07-25,Pretoria,C0040,Vusi Mokoena,Pretoria,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,SnapScan,1,28.79,28.79
+TXN-100305,2025-07-25,Pretoria,C0040,Vusi Mokoena,Pretoria,Gauteng,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,SnapScan,6,36.99,221.94
+TXN-100122,2025-07-26,Unknown,C0100,Thandi Botha,Cape Town,Western Cape,Gold,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,5,12.99,64.95
+TXN-100177,2025-07-26,Johannesburg,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,5,28.99,144.95
+TXN-100220,2025-07-26,Johannesburg,C0085,Ayesha Le Roux,Unknown,Gauteng,Platinum,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Card,3,89.99,269.97
+TXN-100046,2025-07-27,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P031,Dove Body Wash,Personal Care,Dove,Unknown,Cash,1,64.99,64.99
+TXN-100114,2025-07-27,Cape Town,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100114,2025-07-27,Cape Town,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P998,Unknown,Unknown,Unknown,Unknown,Card,1,24.99,24.99
+TXN-100409,2025-07-28,Johannesburg,C0110,Annelie Venter,Johannesburg,Gauteng,Silver,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,2,249.99,499.98
+TXN-100409,2025-07-28,Johannesburg,C0110,Annelie Venter,Johannesburg,Gauteng,Silver,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,1,149.99,149.99
+TXN-100409,2025-07-28,Johannesburg,C0110,Annelie Venter,Johannesburg,Gauteng,Silver,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Card,1,119.99,119.99
+TXN-100482,2025-07-28,Johannesburg,C0035,Johan Ndlovu,Johannesburg,Gauteng,Bronze,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Cash,1,25.19,25.19
+TXN-100482,2025-07-28,Johannesburg,C0035,Johan Ndlovu,Johannesburg,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,1,12.99,12.99
+TXN-100215,2025-07-29,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Cash,2,17.99,35.98
+TXN-100215,2025-07-29,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Cash,2,49.99,99.98
+TXN-100215,2025-07-29,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P034,Portable Power Bank,Electronics,Ellies,Karoo Electronics Importers,Cash,1,399.99,399.99
+TXN-100286,2025-07-30,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P021,Baby Soft Toilet Paper,Household,Baby Soft,Gauteng Household Traders,Card,2,79.99,159.98
+TXN-100286,2025-07-30,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Unknown,4,12.99,51.96
+TXN-100437,2025-07-30,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Cash,3,29.99,89.97
+TXN-100437,2025-07-30,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Cash,4,44.99,179.96
+TXN-100233,2025-08-01,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,SnapScan,3,16.99,50.97
+TXN-100277,2025-08-01,Bloemfontein,C0007,Mpho Baloyi,Bloemfontein,Free State,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,EFT,5,28.99,144.95
+TXN-100358,2025-08-01,Pretoria,C0097,Kagiso Botha,Pretoria,Gauteng,Silver,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,SnapScan,1,39.99,39.99
+TXN-100399,2025-08-01,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,SnapScan,3,26.99,80.97
+TXN-100399,2025-08-01,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P021,Baby Soft Toilet Paper,Household,Baby Soft,Gauteng Household Traders,SnapScan,2,79.99,159.98
+TXN-100342,2025-08-02,Johannesburg,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,SnapScan,1,18.99,18.99
+TXN-100342,2025-08-02,Johannesburg,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,SnapScan,3,59.99,179.97
+TXN-100037,2025-08-04,Pretoria,C0035,Johan Ndlovu,Johannesburg,Gauteng,Bronze,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,1,49.99,49.99
+TXN-100257,2025-08-05,Pretoria,C0083,Imran Cele,Pretoria,Gauteng,Bronze,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Cash,2,32.99,65.98
+TXN-100030,2025-08-06,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Cash,5,31.99,159.95
+TXN-100030,2025-08-06,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Cash,4,34.99,139.96
+TXN-100045,2025-08-06,Bloemfontein,C0091,Pieter Radebe,Bloemfontein,Free State,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Card,5,44.99,224.95
+TXN-100344,2025-08-07,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,1,44.99,44.99
+TXN-100344,2025-08-07,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,Card,4,39.99,159.96
+TXN-100519,2025-08-07,Pretoria,C0083,Imran Cele,Pretoria,Gauteng,Bronze,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,2,44.99,89.98
+TXN-100519,2025-08-07,Pretoria,C0998,Unknown,Unknown,Unknown,Unknown,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,Card,4,39.99,159.96
+TXN-100212,2025-08-08,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Cash,1,18.99,18.99
+TXN-100212,2025-08-08,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Cash,3,54.99,164.97
+TXN-100212,2025-08-08,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Cash,1,49.99,49.99
+TXN-100402,2025-08-08,Durban,C0029,Kyle Naidoo,Durban,KwaZulu-Natal,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Card,3,44.99,134.97
+TXN-100508,2025-08-08,Bloemfontein,C0007,Mpho Baloyi,Bloemfontein,Free State,Bronze,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100135,2025-08-09,Johannesburg,C0059,Imran Mthembu,Pretoria,Gauteng,Bronze,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,SnapScan,4,44.99,179.96
+TXN-100120,2025-08-10,Unknown,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,EFT,2,31.99,63.98
+TXN-100120,2025-08-10,Bloemfontein,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,EFT,1,44.99,44.99
+TXN-100170,2025-08-10,Durban,C0011,Imran Radebe,Durban,KwaZulu-Natal,Bronze,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,1,31.99,31.99
+TXN-100394,2025-08-10,Johannesburg,C0104,Annelie Molefe,Durban,KwaZulu-Natal,Silver,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Card,1,54.99,54.99
+TXN-100394,2025-08-10,Johannesburg,C0104,Annelie Molefe,Durban,KwaZulu-Natal,Silver,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,4,36.99,147.96
+TXN-100394,2025-08-10,Johannesburg,C0104,Annelie Molefe,Durban,KwaZulu-Natal,Silver,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Card,2,44.99,89.98
+TXN-100228,2025-08-11,Durban,C0081,Zodwa Du Toit,Johannesburg,Gauteng,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,3,12.99,38.97
+TXN-100312,2025-08-11,Bloemfontein,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,1,29.99,29.99
+TXN-100312,2025-08-11,Bloemfontein,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,5,36.99,184.95
+TXN-100021,2025-08-12,Johannesburg,C0110,Annelie Venter,Johannesburg,Gauteng,Silver,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Card,2,49.49,98.98
+TXN-100021,2025-08-12,Johannesburg,C0110,Annelie Venter,Johannesburg,Gauteng,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,1,39.99,39.99
+TXN-100253,2025-08-13,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,EFT,2,18.99,37.98
+TXN-100253,2025-08-13,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,EFT,1,36.99,36.99
+TXN-100007,2025-08-14,Johannesburg,C0066,Zanele Mthembu,Unknown,Gauteng,Silver,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,2,16.99,33.98
+TXN-100381,2025-08-14,Johannesburg,C0080,Busisiwe Mahlangu,Johannesburg,Gauteng,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Cash,4,26.99,107.96
+TXN-100012,2025-08-15,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,EFT,3,17.99,53.97
+TXN-100086,2025-08-15,Cape Town,C0105,Tshepo Mthembu,Cape Town,Western Cape,Gold,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,EFT,3,39.99,119.97
+TXN-100086,2025-08-15,Cape Town,C0105,Tshepo Mthembu,Cape Town,Western Cape,Gold,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,EFT,1,54.99,54.99
+TXN-100140,2025-08-15,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Cash,1,34.19,34.19
+TXN-100140,2025-08-15,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Cash,2,129.99,259.98
+TXN-100287,2025-08-15,Durban,C0001,Nomsa Kruger,Unknown,KwaZulu-Natal,Silver,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,3,27.99,83.97
+TXN-100068,2025-08-16,Cape Town,C0003,Chantelle Pillay,Cape Town,Western Cape,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,4,29.99,119.96
+TXN-100068,2025-08-16,Cape Town,C0003,Chantelle Pillay,Cape Town,Western Cape,Gold,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100366,2025-08-16,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,1,31.99,31.99
+TXN-100366,2025-08-16,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,4,32.99,131.96
+TXN-100452,2025-08-16,Pretoria,C0078,Sarah Baloyi,Pretoria,Gauteng,Bronze,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,5,31.99,159.95
+TXN-100151,2025-08-17,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,5,59.99,299.95
+TXN-100416,2025-08-17,Cape Town,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Cash,3,26.99,80.97
+TXN-100304,2025-08-19,Pretoria,C0076,Kagiso Adams,Pretoria,Gauteng,Silver,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,1,31.99,31.99
+TXN-100304,2025-08-19,Unknown,C0076,Kagiso Adams,Pretoria,Gauteng,Silver,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,1,149.99,149.99
+TXN-100506,2025-08-19,Cape Town,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,SnapScan,3,24.99,74.97
+TXN-100506,2025-08-19,Cape Town,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,SnapScan,2,39.99,79.98
+TXN-100113,2025-08-20,Durban,C0074,Tumelo Patel,Durban,KwaZulu-Natal,Gold,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,2,49.99,99.98
+TXN-100132,2025-08-20,Pretoria,C0054,Kyle Jacobs,Pretoria,Gauteng,Platinum,P031,Dove Body Wash,Personal Care,Dove,Unknown,Card,6,64.99,389.94
+TXN-100492,2025-08-20,Durban,C0027,Naledi Moyo,Durban,KwaZulu-Natal,Bronze,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,1,44.99,44.99
+TXN-100492,2025-08-20,Durban,C0027,Naledi Moyo,Durban,KwaZulu-Natal,Bronze,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Card,2,59.99,119.98
+TXN-100353,2025-08-21,Pretoria,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Card,4,59.99,239.96
+TXN-100353,2025-08-21,Pretoria,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,3,12.99,38.97
+TXN-100495,2025-08-21,Bloemfontein,C0086,Imran Nkosi,Bloemfontein,Free State,Silver,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,3,26.99,80.97
+TXN-100495,2025-08-21,Bloemfontein,C0086,Imran Nkosi,Bloemfontein,Free State,Silver,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100103,2025-08-23,Johannesburg,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,1,16.99,16.99
+TXN-100103,2025-08-23,Johannesburg,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,4,31.49,125.96
+TXN-100103,2025-08-23,Johannesburg,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,6,36.99,221.94
+TXN-100348,2025-08-23,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Cash,1,129.99,129.99
+TXN-100309,2025-08-24,Pretoria,C0044,Pieter Baloyi,Pretoria,Gauteng,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,SnapScan,2,12.99,25.98
+TXN-100338,2025-08-24,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Card,2,32.99,65.98
+TXN-100338,2025-08-24,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100504,2025-08-24,Cape Town,C0070,Kabelo Sithole,Cape Town,Western Cape,Silver,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,2,44.99,89.98
+TXN-100520,2025-08-24,Cape Town,Unknown,Unknown,Unknown,Unknown,Unknown,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,3,36.99,110.97
+TXN-100520,2025-08-24,Cape Town,Unknown,Unknown,Unknown,Unknown,Unknown,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,1,31.99,31.99
+TXN-100043,2025-08-26,Bloemfontein,C0086,Imran Nkosi,Bloemfontein,Free State,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,SnapScan,2,39.99,79.98
+TXN-100079,2025-08-31,Pretoria,C0050,Ruan Cele,Pretoria,Gauteng,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,2,18.99,37.98
+TXN-100160,2025-08-31,Cape Town,C0069,Pieter Van Wyk,Cape Town,Western Cape,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,3,18.99,56.97
+TXN-100183,2025-08-31,Cape Town,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Cash,2,26.99,53.98
+TXN-100246,2025-08-31,Pretoria,C0059,Imran Mthembu,Pretoria,Gauteng,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,3,18.99,56.97
+TXN-100246,2025-08-31,Pretoria,C0059,Imran Mthembu,Pretoria,Gauteng,Bronze,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Card,1,32.99,32.99
+TXN-100246,2025-08-31,Pretoria,C0059,Imran Mthembu,Pretoria,Gauteng,Bronze,P031,Dove Body Wash,Personal Care,Dove,Unknown,Card,2,58.49,116.98
+TXN-100392,2025-08-31,Johannesburg,C0098,Rajesh Cele,Bloemfontein,Free State,Silver,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,EFT,2,54.99,109.98
+TXN-100392,2025-08-31,Johannesburg,C0098,Rajesh Cele,Bloemfontein,Free State,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,EFT,3,18.99,56.97
+TXN-100221,2025-09-01,Cape Town,C0080,Busisiwe Mahlangu,Johannesburg,Gauteng,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Cash,2,29.99,59.98
+TXN-100221,2025-09-01,Cape Town,C0080,Busisiwe Mahlangu,Johannesburg,Gauteng,Gold,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Cash,4,54.99,219.96
+TXN-100489,2025-09-01,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,SnapScan,1,34.99,34.99
+TXN-100339,2025-09-02,Cape Town,C0060,David Patel,Cape Town,Western Cape,Gold,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,EFT,1,12.99,12.99
+TXN-100446,2025-09-02,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,2,28.99,57.98
+TXN-100446,2025-09-02,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100327,2025-09-03,Cape Town,C0069,Pieter Van Wyk,Cape Town,Western Cape,Bronze,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Cash,1,54.99,54.99
+TXN-100327,2025-09-03,Cape Town,C0069,Pieter Van Wyk,Cape Town,Western Cape,Bronze,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Cash,1,134.99,134.99
+TXN-100494,2025-09-03,Johannesburg,C0079,Yusuf Du Toit,Johannesburg,Gauteng,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,6,17.99,107.94
+TXN-100494,2025-09-03,Johannesburg,C0079,Yusuf Du Toit,Johannesburg,Gauteng,Bronze,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,3,34.99,104.97
+TXN-100386,2025-09-04,Johannesburg,C0114,Bongani Mokoena,Johannesburg,Gauteng,Silver,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,6,29.99,179.94
+TXN-100386,2025-09-04,Johannesburg,C0114,Bongani Mokoena,Johannesburg,Gauteng,Silver,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,1,249.99,249.99
+TXN-100443,2025-09-04,Johannesburg,C0068,Palesa Khumalo,Johannesburg,Gauteng,Silver,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,5,26.99,134.95
+TXN-100034,2025-09-05,Pretoria,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Cash,3,54.99,164.97
+TXN-100034,2025-09-05,Pretoria,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Cash,3,31.99,95.97
+TXN-100034,2025-09-05,Pretoria,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,4,12.99,51.96
+TXN-100259,2025-09-05,Johannesburg,C0108,Palesa Naidoo,Johannesburg,Gauteng,Silver,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,2,149.99,299.98
+TXN-100224,2025-09-07,Johannesburg,C0028,Naledi Moyo,Cape Town,Western Cape,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,2,17.99,35.98
+TXN-100224,2025-09-07,Johannesburg,C0028,Naledi Moyo,Cape Town,Western Cape,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,4,12.99,51.96
+TXN-100016,2025-09-11,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P021,Baby Soft Toilet Paper,Household,Baby Soft,Gauteng Household Traders,SnapScan,2,79.99,159.98
+TXN-100016,2025-09-11,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,SnapScan,1,39.99,39.99
+TXN-100019,2025-09-13,Durban,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,2,39.99,79.98
+TXN-100126,2025-09-14,Unknown,C0111,Mpho Sithole,Unknown,Gauteng,Platinum,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,SnapScan,1,18.99,18.99
+TXN-100518,2025-09-15,Pretoria,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Cash,2,17.99,35.98
+TXN-100518,2025-09-15,Pretoria,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,Cash,3,39.99,119.97
+TXN-100455,2025-09-16,Pretoria,C0014,Thabo Naidoo,Pretoria,Gauteng,Bronze,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100500,2025-09-16,Bloemfontein,C0079,Yusuf Du Toit,Johannesburg,Gauteng,Bronze,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,1,39.99,39.99
+TXN-100500,2025-09-16,Bloemfontein,C0079,Yusuf Du Toit,Johannesburg,Gauteng,Bronze,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100184,2025-09-17,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,1,18.99,18.99
+TXN-100184,2025-09-17,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,1,22.49,22.49
+TXN-100184,2025-09-17,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Card,2,119.99,239.98
+TXN-100261,2025-09-17,Durban,C0044,Pieter Baloyi,Pretoria,Gauteng,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,SnapScan,2,36.99,73.98
+TXN-100077,2025-09-18,Johannesburg,C0005,Kyle Patel,Johannesburg,Gauteng,Bronze,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,SnapScan,1,39.99,39.99
+TXN-100337,2025-09-18,Bloemfontein,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,5,24.99,124.95
+TXN-100117,2025-09-19,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100066,2025-09-20,Durban,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,3,18.99,56.97
+TXN-100066,2025-09-20,Durban,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,1,28.79,28.79
+TXN-100066,2025-09-20,Durban,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,3,29.99,89.97
+TXN-100051,2025-09-22,Pretoria,C0076,Kagiso Adams,Pretoria,Gauteng,Silver,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,EFT,2,31.99,63.98
+TXN-100188,2025-09-22,Cape Town,C0052,Busisiwe Govender,Cape Town,Western Cape,Bronze,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Cash,1,24.99,24.99
+TXN-100091,2025-09-23,Johannesburg,C0005,Kyle Patel,Johannesburg,Gauteng,Bronze,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,5,15.29,76.45
+TXN-100294,2025-09-23,Durban,C0104,Annelie Molefe,Durban,KwaZulu-Natal,Silver,P031,Dove Body Wash,Personal Care,Dove,Unknown,EFT,1,64.99,64.99
+TXN-100346,2025-09-23,Pretoria,C0094,Mpho Pillay,Pretoria,Gauteng,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,5,29.99,149.95
+TXN-100234,2025-09-24,Cape Town,C0025,Kabelo Molefe,Bloemfontein,Free State,Bronze,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100129,2025-09-25,Durban,C0023,Annelie Mabena,Durban,KwaZulu-Natal,Bronze,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Cash,6,31.99,191.94
+TXN-100270,2025-09-25,Pretoria,C0076,Kagiso Adams,Pretoria,Gauteng,Silver,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,1,34.99,34.99
+TXN-100270,2025-09-25,Pretoria,C0076,Kagiso Adams,Pretoria,Gauteng,Silver,P036,Wired Earphones,Electronics,Sony,Karoo Electronics Importers,Card,1,179.99,179.99
+TXN-100439,2025-09-25,Durban,C0074,Tumelo Patel,Durban,KwaZulu-Natal,Gold,P031,Dove Body Wash,Personal Care,Dove,Unknown,Card,1,64.99,64.99
+TXN-100084,2025-09-26,Pretoria,C0059,Imran Mthembu,Pretoria,Gauteng,Bronze,P997,Unknown,Unknown,Unknown,Unknown,Card,2,36.99,73.98
+TXN-100127,2025-09-28,Durban,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,3,29.99,89.97
+TXN-100510,2025-09-29,Durban,C0103,Chantelle Adams,Durban,KwaZulu-Natal,Gold,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Cash,5,36.99,184.95
+TXN-100209,2025-10-01,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Card,1,49.99,49.99
+TXN-100210,2025-10-01,Johannesburg,C0093,Craig Mthembu,Johannesburg,Gauteng,Silver,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Card,1,49.99,49.99
+TXN-100210,2025-10-01,Johannesburg,C0093,Craig Mthembu,Johannesburg,Gauteng,Silver,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,1,49.99,49.99
+TXN-100070,2025-10-02,Johannesburg,C0025,Kabelo Molefe,Bloemfontein,Free State,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,3,18.99,56.97
+TXN-100139,2025-10-02,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,1,16.19,16.19
+TXN-100157,2025-10-03,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Card,2,59.99,119.98
+TXN-100157,2025-10-03,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,1,249.99,249.99
+TXN-100368,2025-10-03,Cape Town,C0999,Unknown,Unknown,Unknown,Unknown,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,SnapScan,1,44.99,44.99
+TXN-100368,2025-10-03,Cape Town,C0087,Annelie Zulu,Cape Town,Western Cape,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,SnapScan,2,18.99,37.98
+TXN-100435,2025-10-03,Johannesburg,C0024,Craig Mokoena,Durban,KwaZulu-Natal,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,EFT,1,18.99,18.99
+TXN-100448,2025-10-04,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,SnapScan,2,18.99,37.98
+TXN-100448,2025-10-04,Pretoria,C0095,Andile Botha,Pretoria,Gauteng,Silver,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,SnapScan,1,39.99,39.99
+TXN-100026,2025-10-05,Bloemfontein,C0038,Karabo Venter,Bloemfontein,Free State,Bronze,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,1,59.99,59.99
+TXN-100075,2025-10-05,Bloemfontein,C0031,Sipho Patel,Johannesburg,Gauteng,Silver,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,1,31.99,31.99
+TXN-100075,2025-10-05,Bloemfontein,C0031,Sipho Patel,Johannesburg,Gauteng,Silver,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Card,3,62.99,188.97
+TXN-100340,2025-10-05,Bloemfontein,C0007,Mpho Baloyi,Bloemfontein,Free State,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,1,12.99,12.99
+TXN-100514,2025-10-05,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,2,149.99,299.98
+TXN-100118,2025-10-06,Johannesburg,C0072,Nokuthula Van Wyk,Johannesburg,Gauteng,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,SnapScan,1,44.99,44.99
+TXN-100411,2025-10-06,Johannesburg,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Cash,1,18.99,18.99
+TXN-100411,2025-10-06,Johannesburg,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Cash,3,24.99,74.97
+TXN-100411,2025-10-06,Johannesburg,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Cash,1,32.99,32.99
+TXN-100248,2025-10-08,Cape Town,C0034,Pieter Nkosi,Cape Town,Western Cape,Bronze,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,1,36.99,36.99
+TXN-100042,2025-10-10,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Cash,2,54.99,109.98
+TXN-100104,2025-10-10,Johannesburg,C0084,Chantelle Sithole,Johannesburg,Gauteng,Silver,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,SnapScan,2,54.99,109.98
+TXN-100104,2025-10-10,Johannesburg,C0084,Chantelle Sithole,Johannesburg,Gauteng,Silver,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,SnapScan,3,59.99,179.97
+TXN-100245,2025-10-10,Johannesburg,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,SnapScan,5,44.99,224.95
+TXN-100291,2025-10-10,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,EFT,1,31.99,31.99
+TXN-100361,2025-10-10,Johannesburg,C0056,Nomsa Dlamini,Johannesburg,Gauteng,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Cash,1,37.99,37.99
+TXN-100355,2025-10-11,Durban,C0012,Mpho Van Wyk,Durban,KwaZulu-Natal,Bronze,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,6,24.99,149.94
+TXN-100369,2025-10-11,Johannesburg,C0999,Unknown,Unknown,Unknown,Unknown,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,1,28.79,28.79
+TXN-100369,2025-10-11,Johannesburg,C0087,Annelie Zulu,Cape Town,Western Cape,Bronze,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,6,37.99,227.94
+TXN-100369,2025-10-11,Johannesburg,C0087,Annelie Zulu,Cape Town,Western Cape,Bronze,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100498,2025-10-11,Cape Town,C0105,Tshepo Mthembu,Cape Town,Western Cape,Gold,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,4,28.99,115.96
+TXN-100498,2025-10-11,Cape Town,C0105,Tshepo Mthembu,Cape Town,Western Cape,Gold,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,1,149.99,149.99
+TXN-100218,2025-10-13,Cape Town,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,SnapScan,1,62.99,62.99
+TXN-100094,2025-10-14,Pretoria,C0094,Mpho Pillay,Pretoria,Gauteng,Gold,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,4,26.99,107.96
+TXN-100094,2025-10-14,Pretoria,C0094,Mpho Pillay,Pretoria,Gauteng,Gold,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,2,12.99,25.98
+TXN-100487,2025-10-14,Johannesburg,C0064,Andile Venter,Johannesburg,Gauteng,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,2,12.99,25.98
+TXN-100128,2025-10-15,Cape Town,C0003,Chantelle Pillay,Cape Town,Western Cape,Gold,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,EFT,1,54.99,54.99
+TXN-100412,2025-10-17,Cape Town,Unknown,Unknown,Unknown,Unknown,Unknown,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Card,1,119.99,119.99
+TXN-100420,2025-10-17,Cape Town,C0049,Bongani Baloyi,Cape Town,Western Cape,Gold,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Cash,1,26.99,26.99
+TXN-100420,2025-10-17,Cape Town,C0049,Bongani Baloyi,Cape Town,Western Cape,Gold,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Cash,1,44.99,44.99
+TXN-100018,2025-10-18,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,SnapScan,3,32.99,98.97
+TXN-100018,2025-10-18,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,SnapScan,1,25.19,25.19
+TXN-100398,2025-10-18,Cape Town,C0087,Annelie Zulu,Cape Town,Western Cape,Bronze,P031,Dove Body Wash,Personal Care,Dove,Unknown,Card,3,64.99,194.97
+TXN-100244,2025-10-20,Johannesburg,C0057,Sarah Mahlangu,Pretoria,Gauteng,Bronze,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Card,1,54.99,54.99
+TXN-100083,2025-10-21,Durban,C0113,Megan Botha,Durban,KwaZulu-Natal,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,3,39.99,119.97
+TXN-100083,2025-10-21,Durban,C0113,Megan Botha,Durban,KwaZulu-Natal,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Unknown,4,24.99,99.96
+TXN-100083,2025-10-21,Durban,C0113,Megan Botha,Durban,KwaZulu-Natal,Silver,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,1,129.99,129.99
+TXN-100001,2025-10-22,Pretoria,C0026,Karabo Mthembu,Pretoria,Gauteng,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,SnapScan,2,26.99,53.98
+TXN-100001,2025-10-22,Pretoria,C0026,Karabo Mthembu,Pretoria,Gauteng,Bronze,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,SnapScan,1,37.99,37.99
+TXN-100194,2025-10-22,Durban,C0103,Chantelle Adams,Durban,KwaZulu-Natal,Gold,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,5,44.99,224.95
+TXN-100194,2025-10-22,Durban,C0103,Chantelle Adams,Durban,KwaZulu-Natal,Gold,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,3,53.99,161.97
+TXN-100364,2025-10-22,Cape Town,C0042,Themba Dlamini,Johannesburg,Gauteng,Platinum,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,2,24.99,49.98
+TXN-100296,2025-10-24,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,2,16.99,33.98
+TXN-100069,2025-10-25,Johannesburg,C0006,Nokuthula Mabena,Johannesburg,Gauteng,Bronze,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Cash,3,36.99,110.97
+TXN-100217,2025-10-25,Pretoria,C0029,Kyle Naidoo,Durban,KwaZulu-Natal,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,SnapScan,3,28.99,86.97
+TXN-100217,2025-10-25,Pretoria,C0029,Kyle Naidoo,Durban,KwaZulu-Natal,Bronze,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,SnapScan,3,34.99,104.97
+TXN-100306,2025-10-25,Johannesburg,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,3,16.19,48.57
+TXN-100440,2025-10-26,Johannesburg,C0084,Chantelle Sithole,Johannesburg,Gauteng,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,EFT,4,17.99,71.96
+TXN-100148,2025-10-27,Cape Town,C0049,Bongani Baloyi,Cape Town,Western Cape,Gold,P031,Dove Body Wash,Personal Care,Dove,Unknown,Cash,2,64.99,129.98
+TXN-100256,2025-10-27,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,Cash,2,39.99,79.98
+TXN-100517,2025-10-28,Durban,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,1,36.99,36.99
+TXN-100517,2025-10-28,Durban,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,1,249.99,249.99
+TXN-100014,2025-10-29,Johannesburg,C0028,Naledi Moyo,Cape Town,Western Cape,Bronze,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Card,2,59.99,119.98
+TXN-100014,2025-10-29,Johannesburg,C0028,Naledi Moyo,Cape Town,Western Cape,Bronze,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,1,49.99,49.99
+TXN-100505,2025-10-29,Johannesburg,C0064,Andile Venter,Johannesburg,Gauteng,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,3,18.99,56.97
+TXN-100341,2025-10-30,Johannesburg,C0020,Kagiso Mokoena,Johannesburg,Gauteng,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,3,17.99,53.97
+TXN-100341,2025-10-30,Johannesburg,C0020,Kagiso Mokoena,Johannesburg,Gauteng,Bronze,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Card,6,62.99,377.94
+TXN-100373,2025-10-30,Durban,C0103,Chantelle Adams,Durban,KwaZulu-Natal,Gold,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,2,15.29,30.58
+TXN-100373,2025-10-30,Durban,C0103,Chantelle Adams,Durban,KwaZulu-Natal,Gold,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Card,2,39.99,79.98
+TXN-100229,2025-10-31,Johannesburg,C0116,Megan Govender,Johannesburg,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,2,31.99,63.98
+TXN-100383,2025-10-31,Cape Town,C0013,Pieter Maseko,Johannesburg,Gauteng,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,SnapScan,5,37.99,189.95
+TXN-100383,2025-10-31,Cape Town,C0013,Pieter Maseko,Johannesburg,Gauteng,Silver,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,SnapScan,1,119.99,119.99
+TXN-100450,2025-10-31,Cape Town,C0043,Zanele Le Roux,Cape Town,Western Cape,Bronze,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,Card,2,49.99,99.98
+TXN-100515,2025-10-31,Cape Town,Unknown,Unknown,Unknown,Unknown,Unknown,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,Card,5,54.99,274.95
+TXN-100152,2025-11-01,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,SnapScan,2,24.99,49.98
+TXN-100382,2025-11-02,Johannesburg,C0056,Nomsa Dlamini,Johannesburg,Gauteng,Silver,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,2,16.99,33.98
+TXN-100382,2025-11-02,Johannesburg,C0056,Nomsa Dlamini,Johannesburg,Gauteng,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,2,32.99,65.98
+TXN-100382,2025-11-02,Johannesburg,C0056,Nomsa Dlamini,Johannesburg,Gauteng,Silver,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,Card,1,149.99,149.99
+TXN-100263,2025-11-03,Pretoria,C0097,Kagiso Botha,Pretoria,Gauteng,Silver,P999,Unknown,Unknown,Unknown,Unknown,Cash,2,179.99,359.98
+TXN-100511,2025-11-04,Bloemfontein,C0025,Kabelo Molefe,Bloemfontein,Free State,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,EFT,3,17.99,53.97
+TXN-100200,2025-11-06,Durban,C0084,Chantelle Sithole,Johannesburg,Gauteng,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,1,12.99,12.99
+TXN-100231,2025-11-06,Johannesburg,C0022,Karabo Botha,Johannesburg,Gauteng,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,EFT,1,26.99,26.99
+TXN-100231,2025-11-06,Johannesburg,C0022,Karabo Botha,Johannesburg,Gauteng,Bronze,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,EFT,1,59.99,59.99
+TXN-100463,2025-11-06,Cape Town,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,SnapScan,6,16.99,101.94
+TXN-100143,2025-11-08,Cape Town,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Cash,1,26.99,26.99
+TXN-100143,2025-11-08,Cape Town,C0073,Fatima Cele,Cape Town,Western Cape,Silver,P037,Bluetooth Speaker,Electronics,JBL,Karoo Electronics Importers,Cash,1,899.99,899.99
+TXN-100275,2025-11-08,Johannesburg,C0062,Karabo Khumalo,Johannesburg,Gauteng,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,3,24.99,74.97
+TXN-100275,2025-11-08,Johannesburg,C0062,Karabo Khumalo,Johannesburg,Gauteng,Silver,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,2,249.99,499.98
+TXN-100408,2025-11-08,Cape Town,C0100,Thandi Botha,Cape Town,Western Cape,Gold,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,SnapScan,2,16.99,33.98
+TXN-100408,2025-11-08,Cape Town,C0100,Thandi Botha,Cape Town,Western Cape,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,SnapScan,2,29.99,59.98
+TXN-100150,2025-11-09,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,1,34.99,34.99
+TXN-100436,2025-11-09,Durban,C0023,Annelie Mabena,Durban,KwaZulu-Natal,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Cash,1,18.99,18.99
+TXN-100189,2025-11-10,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Cash,4,16.99,67.96
+TXN-100189,2025-11-10,Cape Town,C0997,Unknown,Unknown,Unknown,Unknown,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Cash,3,26.99,80.97
+TXN-100189,2025-11-10,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,1,12.99,12.99
+TXN-100195,2025-11-10,Johannesburg,C0036,Kagiso Govender,Johannesburg,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,1,31.99,31.99
+TXN-100376,2025-11-10,Pretoria,C0069,Pieter Van Wyk,Cape Town,Western Cape,Bronze,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,EFT,2,34.99,69.98
+TXN-100509,2025-11-11,Cape Town,C0018,Lindiwe Mahlangu,Cape Town,Western Cape,Silver,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Cash,1,129.99,129.99
+TXN-100284,2025-11-12,Pretoria,Unknown,Unknown,Unknown,Unknown,Unknown,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100196,2025-11-13,Pretoria,C0059,Imran Mthembu,Pretoria,Gauteng,Bronze,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Cash,3,26.99,80.97
+TXN-100047,2025-11-14,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,SnapScan,3,32.99,98.97
+TXN-100438,2025-11-14,Pretoria,C0033,Fatima Mthembu,Pretoria,Gauteng,Gold,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,SnapScan,2,28.99,57.98
+TXN-100130,2025-11-15,Durban,C0014,Thabo Naidoo,Pretoria,Gauteng,Bronze,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Cash,1,27.99,27.99
+TXN-100130,2025-11-15,Durban,C0014,Thabo Naidoo,Pretoria,Gauteng,Bronze,P032,Rexona Deodorant,Personal Care,Rexona,Cape Wholesale Distributors,Cash,5,39.99,199.95
+TXN-100279,2025-11-15,Durban,C0092,Kagiso Mokoena,Durban,KwaZulu-Natal,Bronze,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Card,2,54.99,109.98
+TXN-100375,2025-11-15,Bloemfontein,C0098,Rajesh Cele,Bloemfontein,Free State,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,6,11.69,70.14
+TXN-100173,2025-11-16,Bloemfontein,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Cash,1,16.99,16.99
+TXN-100173,2025-11-16,Bloemfontein,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Unknown,3,44.99,134.97
+TXN-100282,2025-11-16,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,1,31.99,31.99
+TXN-100282,2025-11-16,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,1,36.99,36.99
+TXN-100301,2025-11-16,Johannesburg,C0009,Imran Radebe,Johannesburg,Gauteng,Platinum,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100486,2025-11-16,Johannesburg,C0116,Megan Govender,Johannesburg,Gauteng,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,EFT,1,17.09,17.09
+TXN-100469,2025-11-17,Pretoria,C0031,Sipho Patel,Johannesburg,Gauteng,Silver,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,3,28.99,86.97
+TXN-100009,2025-11-18,Johannesburg,C0036,Kagiso Govender,Johannesburg,Gauteng,Silver,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,1,249.99,249.99
+TXN-100119,2025-11-18,Johannesburg,C0080,Busisiwe Mahlangu,Johannesburg,Gauteng,Gold,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,3,32.99,98.97
+TXN-100266,2025-11-19,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,1,28.99,28.99
+TXN-100266,2025-11-19,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Cash,1,31.99,31.99
+TXN-100365,2025-11-20,Johannesburg,C0072,Nokuthula Van Wyk,Johannesburg,Gauteng,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,EFT,4,28.99,115.96
+TXN-100365,2025-11-20,Johannesburg,C0072,Nokuthula Van Wyk,Johannesburg,Gauteng,Bronze,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,EFT,2,62.99,125.98
+TXN-100378,2025-11-20,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,4,17.99,71.96
+TXN-100029,2025-11-21,Cape Town,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,5,17.99,89.95
+TXN-100180,2025-11-21,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,1,24.99,24.99
+TXN-100180,2025-11-21,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,2,39.99,79.98
+TXN-100333,2025-11-21,Durban,C0029,Kyle Naidoo,Durban,KwaZulu-Natal,Bronze,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,3,59.99,179.97
+TXN-100462,2025-11-21,Johannesburg,C0056,Nomsa Dlamini,Johannesburg,Gauteng,Silver,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Card,2,32.99,65.98
+TXN-100134,2025-11-22,Durban,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,3,24.99,74.97
+TXN-100169,2025-11-23,Pretoria,C0059,Imran Mthembu,Pretoria,Gauteng,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,SnapScan,1,29.99,29.99
+TXN-100410,2025-11-23,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Card,1,59.99,59.99
+TXN-100410,2025-11-23,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100475,2025-11-23,Durban,C0090,Craig Nkosi,Durban,KwaZulu-Natal,Bronze,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Cash,1,22.49,22.49
+TXN-100475,2025-11-23,Durban,C0090,Craig Nkosi,Durban,KwaZulu-Natal,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,3,12.99,38.97
+TXN-100149,2025-11-24,Cape Town,C0019,Priya Dlamini,Cape Town,Western Cape,Gold,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Cash,1,119.99,119.99
+TXN-100155,2025-11-24,Johannesburg,C0110,Annelie Venter,Johannesburg,Gauteng,Silver,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,SnapScan,4,31.99,127.96
+TXN-100155,2025-11-24,Johannesburg,C0110,Annelie Venter,Johannesburg,Gauteng,Silver,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,SnapScan,5,11.69,58.45
+TXN-100155,2025-11-24,Johannesburg,C0110,Annelie Venter,Johannesburg,Gauteng,Silver,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,SnapScan,2,44.99,89.98
+TXN-100080,2025-11-26,Johannesburg,C0032,Sarah Mabena,Johannesburg,Gauteng,Bronze,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,Card,2,49.99,99.98
+TXN-100080,2025-11-26,Johannesburg,C0032,Sarah Mabena,Johannesburg,Gauteng,Bronze,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,1,249.99,249.99
+TXN-100298,2025-11-27,Johannesburg,C0039,Rajesh Baloyi,Johannesburg,Gauteng,Bronze,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Card,3,32.99,98.97
+TXN-100298,2025-11-27,Johannesburg,C0039,Rajesh Baloyi,Johannesburg,Gauteng,Bronze,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,3,27.99,83.97
+TXN-100298,2025-11-27,Johannesburg,C0039,Rajesh Baloyi,Johannesburg,Gauteng,Bronze,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,2,129.99,259.98
+TXN-100268,2025-11-28,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,2,18.99,37.98
+TXN-100268,2025-11-28,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,2,16.99,33.98
+TXN-100292,2025-11-28,Johannesburg,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,2,44.99,89.98
+TXN-100292,2025-11-28,Johannesburg,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,1,22.49,22.49
+TXN-100292,2025-11-28,Johannesburg,C0101,Busisiwe Du Toit,Johannesburg,Gauteng,Silver,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Card,1,119.99,119.99
+TXN-100331,2025-11-28,Pretoria,C0083,Imran Cele,Pretoria,Gauteng,Bronze,P034,Portable Power Bank,Electronics,Ellies,Karoo Electronics Importers,SnapScan,1,399.99,399.99
+TXN-100250,2025-11-29,Johannesburg,C0056,Nomsa Dlamini,Johannesburg,Gauteng,Silver,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,Card,1,62.99,62.99
+TXN-100417,2025-11-29,Unknown,C0059,Imran Mthembu,Pretoria,Gauteng,Bronze,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Card,6,29.69,178.14
+TXN-100404,2025-11-30,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Card,2,249.99,499.98
+TXN-100186,2025-12-01,Cape Town,C0071,Priya Radebe,Cape Town,Western Cape,Platinum,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,EFT,2,18.99,37.98
+TXN-100326,2025-12-01,Pretoria,C0050,Ruan Cele,Pretoria,Gauteng,Bronze,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100178,2025-12-03,Johannesburg,C0115,Nokuthula Patel,Johannesburg,Gauteng,Bronze,P037,Bluetooth Speaker,Electronics,JBL,Karoo Electronics Importers,Card,1,899.99,899.99
+TXN-100219,2025-12-03,Durban,C0075,Karabo Van Wyk,Durban,KwaZulu-Natal,Bronze,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,SnapScan,3,16.99,50.97
+TXN-100004,2025-12-04,Durban,C0113,Megan Botha,Durban,KwaZulu-Natal,Silver,P035,Phone Charger,Electronics,Ellies,Karoo Electronics Importers,SnapScan,1,149.99,149.99
+TXN-100488,2025-12-04,Durban,C0074,Tumelo Patel,Durban,KwaZulu-Natal,Gold,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,1,34.99,34.99
+TXN-100490,2025-12-04,Johannesburg,C0013,Pieter Maseko,Johannesburg,Gauteng,Silver,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,EFT,4,17.99,71.96
+TXN-100499,2025-12-04,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,3,24.99,74.97
+TXN-100424,2025-12-05,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,1,28.99,28.99
+TXN-100424,2025-12-05,Bloemfontein,Unknown,Unknown,Unknown,Unknown,Unknown,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Cash,1,32.99,32.99
+TXN-100240,2025-12-06,Cape Town,C0069,Pieter Van Wyk,Cape Town,Western Cape,Bronze,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Card,4,54.99,219.96
+TXN-100280,2025-12-06,Cape Town,C0070,Kabelo Sithole,Cape Town,Western Cape,Silver,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,SnapScan,2,32.99,65.98
+TXN-100311,2025-12-06,Pretoria,C0083,Imran Cele,Pretoria,Gauteng,Bronze,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,2,129.99,259.98
+TXN-100516,2025-12-06,Cape Town,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Cash,3,36.99,110.97
+TXN-100516,2025-12-06,Cape Town,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,Cash,1,249.99,249.99
+TXN-100191,2025-12-07,Johannesburg,C0081,Zodwa Du Toit,Johannesburg,Gauteng,Silver,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Card,2,32.99,65.98
+TXN-100251,2025-12-07,Durban,C0010,Zanele Molefe,Pretoria,Gauteng,Platinum,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Cash,4,36.99,147.96
+TXN-100251,2025-12-07,Durban,C0010,Zanele Molefe,Pretoria,Gauteng,Platinum,P031,Dove Body Wash,Personal Care,Dove,Unknown,Cash,4,64.99,259.96
+TXN-100314,2025-12-07,Johannesburg,C0047,Kagiso Mthembu,Johannesburg,Gauteng,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,SnapScan,2,29.99,59.98
+TXN-100415,2025-12-07,Pretoria,C0042,Themba Dlamini,Johannesburg,Gauteng,Platinum,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,29.69,29.69
+TXN-100073,2025-12-10,Johannesburg,C0089,Kabelo Molefe,Durban,KwaZulu-Natal,Gold,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Cash,5,31.99,159.95
+TXN-100223,2025-12-10,Durban,C0023,Annelie Mabena,Durban,KwaZulu-Natal,Bronze,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,3,18.99,56.97
+TXN-100061,2025-12-11,Johannesburg,C0052,Busisiwe Govender,Cape Town,Western Cape,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,1,29.99,29.99
+TXN-100107,2025-12-11,Cape Town,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,SnapScan,1,39.99,39.99
+TXN-100017,2025-12-12,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,2,37.99,75.98
+TXN-100207,2025-12-12,Cape Town,C0060,David Patel,Cape Town,Western Cape,Gold,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,1,39.99,39.99
+TXN-100255,2025-12-12,Johannesburg,C0113,Megan Botha,Durban,KwaZulu-Natal,Silver,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,4,28.99,115.96
+TXN-100255,2025-12-12,Johannesburg,C0113,Megan Botha,Durban,KwaZulu-Natal,Silver,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,Card,1,34.99,34.99
+TXN-100255,2025-12-12,Johannesburg,C0113,Megan Botha,Durban,KwaZulu-Natal,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100272,2025-12-12,Durban,C0029,Kyle Naidoo,Durban,KwaZulu-Natal,Bronze,P036,Wired Earphones,Electronics,Sony,Karoo Electronics Importers,Cash,1,179.99,179.99
+TXN-100108,2025-12-13,Durban,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Card,2,31.99,63.98
+TXN-100108,2025-12-13,Durban,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Card,3,89.99,269.97
+TXN-100108,2025-12-13,Durban,C0118,Fatima Zulu,Durban,KwaZulu-Natal,Gold,P037,Bluetooth Speaker,Electronics,JBL,Karoo Electronics Importers,Card,1,899.99,899.99
+TXN-100239,2025-12-13,Bloemfontein,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,SnapScan,2,35.99,71.98
+TXN-100063,2025-12-15,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,1,24.99,24.99
+TXN-100322,2025-12-15,Pretoria,C0045,Mpho Moyo,Pretoria,Gauteng,Bronze,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,5,59.99,299.95
+TXN-100336,2025-12-15,Johannesburg,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,SnapScan,3,37.99,113.97
+TXN-100336,2025-12-15,Johannesburg,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,SnapScan,3,44.99,134.97
+TXN-100098,2025-12-16,Johannesburg,C0035,Johan Ndlovu,Johannesburg,Gauteng,Bronze,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,1,29.99,29.99
+TXN-100335,2025-12-16,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,2,44.99,89.98
+TXN-100335,2025-12-16,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Unknown,6,27.99,167.94
+TXN-100321,2025-12-17,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,1,17.99,17.99
+TXN-100321,2025-12-17,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Card,2,34.19,68.38
+TXN-100321,2025-12-17,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Card,1,54.99,54.99
+TXN-100010,2025-12-18,Bloemfontein,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,SnapScan,4,31.99,127.96
+TXN-100101,2025-12-18,Cape Town,C0068,Palesa Khumalo,Johannesburg,Gauteng,Silver,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Card,4,54.99,219.96
+TXN-100101,2025-12-18,Cape Town,C0068,Palesa Khumalo,Johannesburg,Gauteng,Silver,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Card,1,107.99,107.99
+TXN-100153,2025-12-18,Bloemfontein,C0084,Chantelle Sithole,Johannesburg,Gauteng,Silver,P014,Ricoffy Instant Coffee,Beverages,Ricoffy,Natal Beverage Partners,Card,3,59.99,179.97
+TXN-100247,2025-12-18,Durban,C0074,Tumelo Patel,Durban,KwaZulu-Natal,Gold,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Cash,2,32.99,65.98
+TXN-100464,2025-12-18,Cape Town,C0117,Themba Dlamini,Bloemfontein,Free State,Silver,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,Card,2,36.99,73.98
+TXN-100142,2025-12-20,Durban,C0012,Mpho Van Wyk,Durban,KwaZulu-Natal,Bronze,P005,Jungle Oats,Groceries,Jungle,Highveld Foods Supply,SnapScan,3,49.99,149.97
+TXN-100491,2025-12-20,Cape Town,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Cash,2,28.99,57.98
+TXN-100491,2025-12-20,Cape Town,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Cash,1,12.99,12.99
+TXN-100491,2025-12-20,Cape Town,C0015,Sipho Pretorius,Cape Town,Western Cape,Bronze,P038,Extension Cord,Electronics,Eurolux,Karoo Electronics Importers,Cash,1,119.99,119.99
+TXN-100008,2025-12-21,Cape Town,C0034,Pieter Nkosi,Cape Town,Western Cape,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Unknown,3,17.99,53.97
+TXN-100008,2025-12-21,Cape Town,C0034,Pieter Nkosi,Cape Town,Western Cape,Bronze,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,SnapScan,1,16.99,16.99
+TXN-100008,2025-12-21,Cape Town,C0034,Pieter Nkosi,Cape Town,Western Cape,Bronze,P030,Sunsilk Shampoo,Personal Care,Sunsilk,Cape Wholesale Distributors,SnapScan,6,49.99,299.94
+TXN-100105,2025-12-21,Johannesburg,C0013,Pieter Maseko,Johannesburg,Gauteng,Silver,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,SnapScan,2,16.99,33.98
+TXN-100105,2025-12-21,Johannesburg,C0013,Pieter Maseko,Johannesburg,Gauteng,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,SnapScan,5,32.99,164.95
+TXN-100105,2025-12-21,Johannesburg,C0013,Pieter Maseko,Johannesburg,Gauteng,Silver,P033,Rechargeable Lamp,Electronics,Eurolux,Karoo Electronics Importers,SnapScan,1,249.99,249.99
+TXN-100387,2025-12-21,Cape Town,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,1,18.99,18.99
+TXN-100387,2025-12-21,Cape Town,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,2,28.99,57.98
+TXN-100387,2025-12-21,Cape Town,C0099,Mpho Naidoo,Cape Town,Western Cape,Gold,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,1,59.99,59.99
+TXN-100433,2025-12-21,Pretoria,C0105,Tshepo Mthembu,Cape Town,Western Cape,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,4,29.99,119.96
+TXN-100015,2025-12-22,Johannesburg,C0009,Imran Radebe,Johannesburg,Gauteng,Platinum,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,Card,4,12.99,51.96
+TXN-100372,2025-12-22,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,Card,1,54.99,54.99
+TXN-100372,2025-12-22,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P039,Energy Saver Bulb,Electronics,Osram,Karoo Electronics Importers,Card,2,39.99,79.98
+TXN-100390,2025-12-22,Pretoria,C0057,Sarah Mahlangu,Pretoria,Gauteng,Bronze,P018,Sunlight Dishwashing Liquid,Household,Sunlight,Gauteng Household Traders,SnapScan,5,34.99,174.95
+TXN-100477,2025-12-22,Durban,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Card,4,27.99,111.96
+TXN-100477,2025-12-22,Durban,C0058,Heinrich Mokoena,Johannesburg,Gauteng,Silver,P025,Colgate Toothpaste,Personal Care,Colgate,Cape Wholesale Distributors,Card,1,32.99,32.99
+TXN-100097,2025-12-23,Durban,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Cash,2,39.99,79.98
+TXN-100097,2025-12-23,Durban,C0051,Priya Jacobs,Durban,KwaZulu-Natal,Bronze,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Cash,2,31.99,63.98
+TXN-100003,2025-12-24,Bloemfontein,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P001,Tastic Long Grain Rice,Groceries,Tastic,Highveld Foods Supply,Card,2,44.99,89.98
+TXN-100003,2025-12-24,Bloemfontein,C0096,Kabelo Jacobs,Bloemfontein,Free State,Silver,P019,Handy Andy Cleaner,Household,Handy Andy,Gauteng Household Traders,Card,3,31.99,95.97
+TXN-100216,2025-12-24,Durban,C0102,Themba Patel,Durban,KwaZulu-Natal,Silver,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Card,1,54.99,54.99
+TXN-100232,2025-12-24,Durban,C0103,Chantelle Adams,Durban,KwaZulu-Natal,Gold,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,EFT,5,26.99,134.95
+TXN-100232,2025-12-24,Durban,C0103,Chantelle Adams,Durban,KwaZulu-Natal,Gold,P024,Sta-Soft Fabric Softener,Household,Sta-Soft,Gauteng Household Traders,EFT,6,54.99,329.94
+TXN-100254,2025-12-24,Pretoria,C0006,Nokuthula Mabena,Johannesburg,Gauteng,Bronze,P003,Sasko Cake Flour,Unknown,Sasko,Highveld Foods Supply,Card,2,33.29,66.58
+TXN-100303,2025-12-24,Cape Town,C0053,Palesa Jacobs,Cape Town,Western Cape,Bronze,P002,White Star Maize Meal,Groceries,White Star,Free State Agri Supplies,Cash,3,54.99,164.97
+TXN-100413,2025-12-24,Johannesburg,C0066,Zanele Mthembu,Unknown,Gauteng,Silver,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,SnapScan,3,31.99,95.97
+TXN-100056,2025-12-25,Cape Town,C0119,Heinrich Venter,Cape Town,Western Cape,Bronze,P034,Portable Power Bank,Electronics,Ellies,Karoo Electronics Importers,SnapScan,1,399.99,399.99
+TXN-100391,2025-12-25,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P017,Omo Washing Powder,Household,Omo,Gauteng Household Traders,Card,5,89.99,449.95
+TXN-100391,2025-12-25,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,Card,3,29.99,89.97
+TXN-100391,2025-12-25,Cape Town,C0041,Nomsa Ndlovu,Cape Town,Western Cape,Silver,P029,Dettol Antiseptic Liquid,Personal Care,Dettol,Cape Wholesale Distributors,Card,3,54.99,164.97
+TXN-100035,2025-12-26,Johannesburg,C0048,Tshepo Le Roux,Johannesburg,Gauteng,Bronze,P015,Freshpak Rooibos Tea,Beverages,Freshpak,Natal Beverage Partners,Cash,4,37.99,151.96
+TXN-100115,2025-12-26,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P007,All Gold Tomato Sauce,Groceries,All Gold,Unknown,Card,1,32.99,32.99
+TXN-100115,2025-12-26,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,5,59.99,299.95
+TXN-100115,2025-12-26,Pretoria,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P040,Solar Torch,Electronics,Ellies,Karoo Electronics Importers,Card,1,129.99,129.99
+TXN-100116,2025-12-26,Johannesburg,C0116,Megan Govender,Johannesburg,Gauteng,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,2,18.99,37.98
+TXN-100133,2025-12-26,Johannesburg,C0047,Kagiso Mthembu,Johannesburg,Gauteng,Gold,P031,Dove Body Wash,Personal Care,Dove,Unknown,SnapScan,1,64.99,64.99
+TXN-100377,2025-12-26,Unknown,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P020,Domestos Bleach,Household,Domestos,Gauteng Household Traders,SnapScan,1,29.99,29.99
+TXN-100377,2025-12-26,Cape Town,C0109,Kagiso Du Toit,Cape Town,Western Cape,Gold,P026,Lux Soap,Personal Care,Lux,Cape Wholesale Distributors,SnapScan,1,11.69,11.69
+TXN-100071,2025-12-28,Durban,C0091,Pieter Radebe,Bloemfontein,Free State,Bronze,P011,Appletiser 1.25L,Beverages,Appletiser,Cape Wholesale Distributors,Card,3,28.99,86.97
+TXN-100162,2025-12-28,Johannesburg,C0032,Sarah Mabena,Johannesburg,Gauteng,Bronze,P028,Nivea Roll On,Personal Care,Nivea,Cape Wholesale Distributors,Card,1,40.49,40.49
+TXN-100501,2025-12-28,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,4,16.99,67.96
+TXN-100093,2025-12-29,Johannesburg,C0079,Yusuf Du Toit,Johannesburg,Gauteng,Bronze,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Cash,3,31.99,95.97
+TXN-100038,2025-12-30,Durban,Unknown,Unknown,Unknown,Unknown,Unknown,P008,Simba Chips,Groceries,Simba,Highveld Foods Supply,Card,6,16.99,101.94
+TXN-100087,2025-12-30,Johannesburg,C0061,Kyle Venter,Pretoria,Gauteng,Silver,P027,Vaseline Body Lotion,Personal Care,Vaseline,Cape Wholesale Distributors,Card,4,59.99,239.96
+TXN-100145,2025-12-30,Bloemfontein,C0098,Rajesh Cele,Bloemfontein,Free State,Silver,P006,Albany Best Of Both Bread,Groceries,Albany,Free State Agri Supplies,Card,2,18.99,37.98
+TXN-100323,2025-12-30,Johannesburg,C0037,Andile Patel,Bloemfontein,Free State,Bronze,P004,Koo Baked Beans,Groceries,Unknown,Highveld Foods Supply,Card,1,17.99,17.99
+TXN-100323,2025-12-30,Johannesburg,C0037,Andile Patel,Bloemfontein,Free State,Bronze,P016,Valpre Spring Water 5L,Beverages,Valpre,Cape Wholesale Distributors,Card,2,24.99,49.98
+TXN-100427,2025-12-30,Pretoria,C0063,Bongani Patel,Pretoria,Gauteng,Gold,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,2,26.99,53.98
+TXN-100172,2025-12-31,Durban,C0085,Ayesha Le Roux,Unknown,Gauteng,Platinum,P010,Fanta Orange 2L,Beverages,Fanta,Natal Beverage Partners,Card,1,26.99,26.99
+TXN-100329,2025-12-31,Bloemfontein,C0086,Imran Nkosi,Bloemfontein,Free State,Silver,P013,Five Roses Tea Bags,Unknown,Five Roses,Cape Wholesale Distributors,Cash,6,39.99,239.94
+TXN-100370,2025-12-31,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P012,Ceres Orange Juice,Beverages,Ceres,Cape Wholesale Distributors,Cash,5,31.99,159.95
+TXN-100370,2025-12-31,Johannesburg,Unknown,Unknown,Unknown,Unknown,Unknown,P031,Dove Body Wash,Personal Care,Dove,Unknown,Cash,3,64.99,194.97
+TXN-100478,2025-12-31,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P022,Glad Refuse Bags,Household,Glad,Gauteng Household Traders,SnapScan,6,36.99,221.94
+TXN-100478,2025-12-31,Johannesburg,C0004,Kyle Mabena,Johannesburg,Gauteng,Gold,P023,Doom Insect Spray,Household,Doom,Gauteng Household Traders,SnapScan,3,62.99,188.97
+TXN-100478,2025-12-31,Johannesburg,C0996,Unknown,Unknown,Unknown,Unknown,P034,Portable Power Bank,Electronics,Ellies,Karoo Electronics Importers,SnapScan,2,399.99,799.98
+TXN-100483,2025-12-31,Bloemfontein,C0091,Pieter Radebe,Bloemfontein,Free State,Bronze,P009,Coca-Cola 2L,Unknown,Coca-Cola,Natal Beverage Partners,Cash,3,27.99,83.97

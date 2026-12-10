@@ -1,0 +1,53 @@
+Quarantine_Reason,Transaction_ID_Raw,Transaction_Date_Raw,Branch,Customer_ID,Product_ID,Quantity_Raw,Unit_Price_Raw,Payment_Method
+Missing Transaction_ID,,2025-03-29,Cape Town,C0099,P022,4,36.99,Card
+Missing Transaction_ID,,2025-05-09,Johannesburg,C0079,P028,2,44.99,Card
+Missing Transaction_ID,,11/01/2025,Cape Town,C0109,P024,1,49.49,Cash
+Missing Transaction_ID,,30/08/2025,Johannesburg,C0022,P033,1,249.99,Cash
+Missing Transaction_ID,,12-Nov-2025,Pretoria,Unknown,P007,2,32.99,Card
+Missing Transaction_ID,,"March 03, 2025",Pretoria,C0016,P002,1,54.99,Card
+Missing Transaction_ID,,2025-04-22,Pretoria,C0102,P002,3,54.99,Card
+Missing Transaction_ID,,29-Dec-2025,Cape Town,C0105,P024,3,54.99,Card
+Malformed Transaction_ID (not TXN-######),TXN-ABC12,2025-12-15,Pretoria,C0024,P022,1,36.99,EFT
+Malformed Transaction_ID (not TXN-######),TX-100999,2025-12-13,Bloemfontein,C0004,P029,5,54.99,SnapScan
+Malformed Transaction_ID (not TXN-######),TXN-12,2025-02-26,Cape Town,Unknown,P018,4,34.99,Card
+Malformed Transaction_ID (not TXN-######),100345,05/12/2025,Bloemfontein,Unknown,P016,6,24.99,Cash
+Malformed Transaction_ID (not TXN-######),TXN100346,09/03/2025,Johannesburg,Unknown,P004,1,17.99,Card
+Missing Transaction_Date,TXN-100006,,Durban,C0090,P026,1,12.99,SnapScan
+Missing Transaction_Date,TXN-100013,,Durban,C0118,P021,2,79.99,Cash
+Missing Transaction_Date,TXN-100192,,Cape Town,Unknown,P007,5,32.99,Card
+Missing Transaction_Date,TXN-100352,,Cape Town,C0025,P024,5,54.99,Card
+Unreadable / impossible Transaction_Date,TXN-100138,31/04/2025,Cape Town,C0117,P006,1,18.99,Card
+Unreadable / impossible Transaction_Date,TXN-100260,2025-02-30,Pretoria,C0011,P016,1,24.99,Card
+Unreadable / impossible Transaction_Date,TXN-100439,2025-13-05,Durban,C0074,P008,1,16.99,Card
+Transaction_Date outside 2024-01-01 to 2025-12-31,TXN-100088,15/01/2030,Pretoria,C0117,P039,1,39.99,Card
+Transaction_Date outside 2024-01-01 to 2025-12-31,TXN-100308,2031-03-14,Pretoria,C0016,P026,4,11.69,Card
+Transaction_Date outside 2024-01-01 to 2025-12-31,TXN-100389,1900-01-01,Pretoria,C0016,P015,5,37.99,Cash
+Missing Product_ID,TXN-100022,"April 11, 2025",Johannesburg,C0079,,2,32.99,Card
+Missing Product_ID,TXN-100039,2025-12-27,Johannesburg,C0022,,3,49.99,Card
+Missing Product_ID,TXN-100295,2025-09-09,Pretoria,C0057,,1,31.99,Card
+Missing Quantity,TXN-100024,"September 27, 2025",Durban,C0090,P021,,79.99,EFT
+Missing Quantity,TXN-100107,2025-12-11,Cape Town,C0102,P018,,34.99,SnapScan
+Missing Quantity,TXN-100144,2025-04-13,Pretoria,C0045,P018,,34.99,Card
+Missing Quantity,TXN-100173,2025-11-16,Bloemfontein,C0096,P021,,79.99,Cash
+Missing Quantity,TXN-100379,09/05/2025,Pretoria,Unknown,P021,,79.99,Card
+Missing Quantity,TXN-100468,14/02/2025,Johannesburg,C0009,P008,,16.99,Card
+Quantity is not numeric,TXN-100281,2025-06-13,Durban,C0024,P026,two,12.99,SnapScan
+Quantity is not numeric,TXN-100348,23-Aug-2025,Pretoria,C0095,P017,three,89.99,Cash
+"Negative Quantity (possible return, no return flag)",TXN-100032,2025-02-18,Pretoria,C0105,P038,-4,119.99,Card
+"Negative Quantity (possible return, no return flag)",TXN-100099,19/12/2025,Johannesburg,C0032,P030,-3,49.99,Card
+"Negative Quantity (possible return, no return flag)",TXN-100146,2025-09-01,Johannesburg,C0006,P010,-1,26.99,SnapScan
+"Negative Quantity (possible return, no return flag)",TXN-100185,2025-03-20,Durban,C0118,P020,-1,29.99,EFT
+"Negative Quantity (possible return, no return flag)",TXN-100244,2025-10-20,Johannesburg,C0057,P006,-4,18.99,Card
+"Negative Quantity (possible return, no return flag)",TXN-100414,"September 03, 2025",Johannesburg,C0018,P004,-3,17.99,SnapScan
+"Negative Quantity (possible return, no return flag)",TXN-100453,14-Jan-2025,Bloemfontein,C0091,P016,-4,24.99,Card
+Zero Quantity,TXN-100190,2025-07-16,Bloemfontein,C0106,P003,0,36.99,Card
+Zero Quantity,TXN-100245,10/10/2025,Johannesburg,C0102,P038,0,107.99,SnapScan
+Zero Quantity,TXN-100275,2025-11-08,Johannesburg,C0062,P012,0,31.99,Card
+Zero Quantity,TXN-100408,08-Nov-2025,Cape Town,C0100,P019,0,31.99,SnapScan
+Zero Quantity,TXN-100469,2025-11-17,Pretoria,C0031,P030,0,49.99,Cash
+Quantity is not a whole number,TXN-100030,06-Aug-2025,Pretoria,Unknown,P022,2.5,36.99,Cash
+Quantity is not a whole number,TXN-100148,2025-10-27,Cape Town,C0049,P003,2.5,36.99,Cash
+Quantity above limit of 50,TXN-100011,2025-05-05,Johannesburg,C0008,P018,500,34.99,Card
+Quantity above limit of 50,TXN-100020,2025-05-31,Cape Town,C0015,P004,999,17.99,Card
+Quantity above limit of 50,TXN-100028,2025-07-02,Cape Town,C0100,P018,250,34.99,SnapScan
+Invalid Unit_Price and no valid catalogue price,TXN-100366,16/08/2025,Pretoria,C0095,P020,3,-29.99,Card
